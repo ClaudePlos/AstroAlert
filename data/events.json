@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T19:07:22Z",
+ "generated_at": "2026-11-28T23:38:05Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -51,15 +51,15 @@
  ],
  "apod": {
   "title": "NASA Science",
-  "date": "2026-11-26",
+  "date": "2026-11-28",
   "image": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
   "hdimage": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
   "credit": {
    "pl": "NASA / domena publiczna",
    "en": "NASA / public domain"
   },
-  "explanation": "Beauty is in the eye of the beholder. And there is much to behold in today's featured image. The Milky Way shines bright in the sky of Brazil, over the white sand dunes and dark lagoons of Lençóis Maranhenses National Park. We can see different parts of the Milky Way as it apparently rotates in the sky every night and throughout the year. This composite image was taken later in the night in July from a latitude of approximately 2º south. It shows some prominent Milky Way features, such as dark dust lanes and colorful nebulas. But does the Galaxy really appear arched like a rainbow in the sky? No, this is an artifact of a picture taken with a wide-angle lens. As the Galaxy was artfully framed by the photographer, it matches the contour of the dark lagoon creating the illusion of a cosmic eye, half in space and half on the ground. Is this eye in the sky looking back at you?Tomorrow's picture: what's next?\t\t\t\t\t\t",
-  "link": "https://apod.nasa.gov/apod/ap261126.html"
+  "explanation": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last to walk (or drive) on the Moon.Tomorrow's picture: dark cloud\t\t\t\t\t\t",
+  "link": "https://apod.nasa.gov/apod/ap261128.html"
  },
  "stats": {
   "total": 143,
@@ -285,7 +285,7 @@
     "pl": "Falcon 9 Block 5 | USSF-380",
     "en": "Falcon 9 Block 5 | USSF-380"
    },
-   "starts_at": "2026-11-29T06:26:45Z",
+   "starts_at": "2026-11-29T08:26:35Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
@@ -332,7 +332,7 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-11-29T04:39:03Z",
+   "rescheduled_from": "2026-11-29T06:26:45Z",
    "updated_on": "2026-11-28",
    "poland": {
     "visible": false
