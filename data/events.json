@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:33:01Z",
+ "generated_at": "2026-11-30T00:05:17Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -19,7 +19,7 @@
     "en": "Astronomical calculations"
    },
    "status": "ok",
-   "count": 111
+   "count": 112
   },
   {
    "id": "launchlibrary",
@@ -62,12 +62,12 @@
   "link": "https://apod.nasa.gov/apod/ap261129.html"
  },
  "stats": {
-  "total": 142,
-  "upcoming": 142,
-  "poland": 34,
-  "new_today": 4,
+  "total": 143,
+  "upcoming": 143,
+  "poland": 35,
+  "new_today": 2,
   "by_category": {
-   "sky": 111,
+   "sky": 112,
    "launch": 25,
    "spaceweather": 0,
    "asteroid": 6,
@@ -150,8 +150,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-11-30T02:26:00Z",
-   "updated_on": "2026-11-29",
    "poland": {
     "visible": false
    }
@@ -653,66 +651,6 @@
    }
   },
   {
-   "id": "neo-3654413-2026-12-03",
-   "title": {
-    "pl": "Przelot planetoidy 2013 XB10",
-    "en": "Asteroid 2013 XB10 passes by"
-   },
-   "starts_at": "2026-12-03T03:01:00Z",
-   "category": "asteroid",
-   "subcategory": "close-approach",
-   "importance": 3,
-   "summary": {
-    "pl": "Planetoida o średnicy szacowanej na 284–634 m minie Ziemię w odległości 22,32 mln km, czyli 58,1 odległości Ziemia–Księżyc, z prędkością 11,4 km/s. Dla skali: wielkości niewielkiego wzgórza. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
-    "en": "An asteroid with an estimated diameter of 284–634 m will pass Earth at 22.32 million km, or 58.1 times the Earth–Moon distance, travelling at 11.4 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
-   },
-   "tags": [
-    {
-     "pl": "planetoida",
-     "en": "asteroid"
-    },
-    {
-     "pl": "NEO",
-     "en": "NEO"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Karta obiektu w bazie JPL",
-      "en": "Object record in the JPL database"
-     },
-     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3654413"
-    },
-    {
-     "label": {
-      "pl": "Najbliższe przeloty – CNEOS",
-      "en": "Upcoming close approaches – CNEOS"
-     },
-     "url": "https://cneos.jpl.nasa.gov/ca/"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NASA NeoWs / CNEOS",
-    "en": "NASA NeoWs / CNEOS"
-   },
-   "source_id": "neows",
-   "added_on": "2026-11-29",
-   "extra": {
-    "miss_distance_km": 22316219,
-    "lunar_distances": 58.05,
-    "diameter_m": [
-     284,
-     634
-    ],
-    "hazardous": false
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "neo-3621568-2026-12-03",
    "title": {
     "pl": "Przelot planetoidy 2012 XM145",
@@ -891,6 +829,66 @@
      "pl": "Misja z polskim wątkiem.",
      "en": "A mission with a Polish connection."
     }
+   }
+  },
+  {
+   "id": "neo-3410589-2026-12-07",
+   "title": {
+    "pl": "Przelot planetoidy 2008 JY30",
+    "en": "Asteroid 2008 JY30 passes by"
+   },
+   "starts_at": "2026-12-07T19:44:00Z",
+   "category": "asteroid",
+   "subcategory": "close-approach",
+   "importance": 3,
+   "summary": {
+    "pl": "Planetoida o średnicy szacowanej na 445–995 m minie Ziemię w odległości 26,50 mln km, czyli 69,0 odległości Ziemia–Księżyc, z prędkością 23,3 km/s. Dla skali: obiekt tej skali to już poważny gracz w katalogu planetoid bliskich Ziemi. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
+    "en": "An asteroid with an estimated diameter of 445–995 m will pass Earth at 26.50 million km, or 69.0 times the Earth–Moon distance, travelling at 23.3 km/s. For scale: an object of this scale is a heavyweight in the catalogue of near-Earth asteroids. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
+   },
+   "tags": [
+    {
+     "pl": "planetoida",
+     "en": "asteroid"
+    },
+    {
+     "pl": "NEO",
+     "en": "NEO"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Karta obiektu w bazie JPL",
+      "en": "Object record in the JPL database"
+     },
+     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3410589"
+    },
+    {
+     "label": {
+      "pl": "Najbliższe przeloty – CNEOS",
+      "en": "Upcoming close approaches – CNEOS"
+     },
+     "url": "https://cneos.jpl.nasa.gov/ca/"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "NASA NeoWs / CNEOS",
+    "en": "NASA NeoWs / CNEOS"
+   },
+   "source_id": "neows",
+   "added_on": "2026-11-30",
+   "extra": {
+    "miss_distance_km": 26504644,
+    "lunar_distances": 68.95,
+    "diameter_m": [
+     445,
+     995
+    ],
+    "hazardous": false
+   },
+   "poland": {
+    "visible": false
    }
   },
   {
@@ -9220,6 +9218,86 @@
     },
     "max_altitude": 16.7,
     "best_time": "2027-12-30T15:20:00Z"
+   }
+  },
+  {
+   "id": "maksimum-roju-kwadrantydy-2028-01-03-6eda1d0d",
+   "title": {
+    "pl": "Maksimum roju Kwadrantydy",
+    "en": "Quadrantids meteor shower peak"
+   },
+   "starts_at": "2028-01-03T02:00:00Z",
+   "category": "sky",
+   "subcategory": "meteors",
+   "importance": 5,
+   "summary": {
+    "pl": "Pierwszy duży rój roku, o bardzo wąskim maksimum – trwa zaledwie kilka godzin, więc trafienie w nie jest kwestią szczęścia. W maksimum teoretycznie do 110 meteorów na godzinę (ZHR – przy idealnie ciemnym niebie i radiancie w zenicie; realnie zwykle kilka razy mniej). Radiant w gwiazdozbiorze Wolarza. Księżyc oświetlony w 31% nieco rozjaśni niebo. Nie potrzeba żadnego sprzętu – wystarczy leżak, ciepłe ubranie i miejsce z dala od miejskich świateł.",
+    "en": "The first major shower of the year, with a very narrow maximum lasting only a few hours – catching it is largely a matter of luck. At maximum, up to 110 meteors per hour in theory (the ZHR – under a perfectly dark sky with the radiant overhead; in practice usually several times fewer). The radiant lies in Boötes. A Moon 31% illuminated will brighten the sky a little. No equipment needed – just a reclining chair, warm clothes and a spot away from city lights."
+   },
+   "tags": [
+    {
+     "pl": "meteory",
+     "en": "meteors"
+    },
+    {
+     "pl": "Kwadrantydy",
+     "en": "Quadrantids"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Kalendarz rojów IMO",
+      "en": "IMO meteor shower calendar"
+     },
+     "url": "https://www.imo.net/resources/calendar/"
+    },
+    {
+     "label": {
+      "pl": "O roju – Wikipedia",
+      "en": "About the shower – Wikipedia"
+     },
+     "url": {
+      "pl": "https://pl.wikipedia.org/wiki/Kwadrantydy",
+      "en": "https://en.wikipedia.org/wiki/Quadrantids"
+     }
+    },
+    {
+     "label": {
+      "pl": "Mapa nieba na dziś (Stellarium Web)",
+      "en": "Tonight's sky map (Stellarium Web)"
+     },
+     "url": "https://stellarium-web.org/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarium – In-The-Sky.org",
+      "en": "Calendar – In-The-Sky.org"
+     },
+     "url": "https://in-the-sky.org/newscal.php"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "obliczenia własne (efemerydy)",
+    "en": "own ephemeris calculations"
+   },
+   "source_id": "sky",
+   "added_on": "2026-11-30",
+   "extra": {
+    "zhr": 110,
+    "moon_illumination": 0.31,
+    "radiant_ra": 15.33,
+    "radiant_dec": 49
+   },
+   "poland": {
+    "visible": true,
+    "note": {
+     "pl": "Radiant wznosi się 73° nad horyzont – rój jest z Polski dobrze ustawiony.",
+     "en": "The radiant climbs 73° above the horizon – the shower is well placed for Poland."
+    },
+    "max_altitude": 72.6,
+    "best_time": "2028-01-04T05:20:00Z"
    }
   }
  ]
