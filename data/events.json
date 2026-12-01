@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:21:36Z",
+ "generated_at": "2026-12-01T08:29:57Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -51,26 +51,26 @@
  ],
  "apod": {
   "title": "NASA Science",
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "image": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
   "hdimage": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
   "credit": {
    "pl": "NASA / domena publiczna",
    "en": "NASA / public domain"
   },
-  "explanation": "Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated places in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier (Ophiuchus) known as Barnard 68, pictured here. That no stars are visible in the center indicates that Barnard 68 is relatively nearby, with measurements placing it about 500 light-years away and half a light-year across. It is not known exactly how molecular clouds like Barnard 68 form, but it is known that these clouds are themselves likely places for new stars to form. In fact, Barnard 68 itself has been found likely to collapse and form a new star system. It is possible to look right through the cloud in infrared light.Tomorrow's Picture: open space\t\t\t\t\t\t",
-  "link": "https://apod.nasa.gov/apod/ap261129.html"
+  "explanation": "What happens to a small asteroid if you crash something into it? That is what NASA's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos. The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can. To find out more details of what happened, though, ESA launched the Hera mission, which arrived in late October to image the asteroid pair. In the featured Hera image, the larger Didymos looks just like it used to -- but impacted Dimorphos, on the upper left, does not. Close inspection shows that smaller Dimorphos now has a new flattened region roughly the size of a stadium. This region will be closely studied to see how future Earth-defense impactors might be even better designed.Tomorrow's picture: a bell\t\t\t\t\t\t",
+  "link": "https://apod.nasa.gov/apod/ap261201.html"
  },
  "stats": {
   "total": 143,
-  "upcoming": 142,
+  "upcoming": 140,
   "poland": 35,
-  "new_today": 5,
+  "new_today": 6,
   "by_category": {
-   "sky": 111,
+   "sky": 110,
    "launch": 25,
    "spaceweather": 0,
-   "asteroid": 6,
+   "asteroid": 5,
    "mission": 0
   }
  },
@@ -163,63 +163,6 @@
     },
     "max_altitude": 46.5,
     "best_time": "2026-12-01T04:30:00Z"
-   }
-  },
-  {
-   "id": "ll2-8b46d360-6b3b-423f-9036-d5568e485624",
-   "title": {
-    "pl": "Kinetica 1 | Unknown Payload",
-    "en": "Kinetica 1 | Unknown Payload"
-   },
-   "starts_at": "2026-12-01T01:45:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
-   "summary": {
-    "pl": "Start rakiety Kinetica 1 – CAS Space. Miejsce: Haiyang Oriental Spaceport. Status terminu: potwierdzony. Misja: Details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Kinetica 1, operated by CAS Space. Site: Haiyang Oriental Spaceport. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "CAS Space",
-     "en": "CAS Space"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Haiyang Oriental Spaceport",
-    "en": "Haiyang Oriental Spaceport"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-11-20",
-   "extra": {
-    "status": "Go for Launch"
-   },
-   "poland": {
-    "visible": false
    }
   },
   {
@@ -473,63 +416,6 @@
    }
   },
   {
-   "id": "ll2-5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "title": {
-    "pl": "Falcon 9 Block 5 | NROL-132",
-    "en": "Falcon 9 Block 5 | NROL-132"
-   },
-   "starts_at": "2026-12-02T20:30:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
-   "summary": {
-    "pl": "Start rakiety Falcon 9 Block 5 – SpaceX. Miejsce: Vandenberg SFB, CA, USA. Status terminu: potwierdzony. Misja: Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: confirmed. Mission: Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "SpaceX",
-     "en": "SpaceX"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Vandenberg SFB, CA, USA",
-    "en": "Vandenberg SFB, CA, USA"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-11-23",
-   "extra": {
-    "status": "Go for Launch"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "neo-3621568-2026-12-03",
    "title": {
     "pl": "Przelot planetoidy 2012 XM145",
@@ -585,6 +471,65 @@
     ],
     "hazardous": false
    },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "ll2-5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+   "title": {
+    "pl": "Falcon 9 Block 5 | NROL-132",
+    "en": "Falcon 9 Block 5 | NROL-132"
+   },
+   "starts_at": "2026-12-03T20:16:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety Falcon 9 Block 5 – SpaceX. Miejsce: Vandenberg SFB, CA, USA. Status terminu: potwierdzony. Misja: Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: confirmed. Mission: Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "SpaceX",
+     "en": "SpaceX"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Vandenberg SFB, CA, USA",
+    "en": "Vandenberg SFB, CA, USA"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-11-23",
+   "extra": {
+    "status": "Go for Launch"
+   },
+   "rescheduled_from": "2026-12-02T20:30:00Z",
+   "updated_on": "2026-12-01",
    "poland": {
     "visible": false
    }
@@ -763,8 +708,6 @@
    "extra": {
     "status": "To Be Confirmed"
    },
-   "rescheduled_from": "2026-12-31T00:00:00Z",
-   "updated_on": "2026-12-01",
    "poland": {
     "visible": false
    }
@@ -2569,6 +2512,63 @@
    "location": {
     "pl": "Haiyang Oriental Spaceport",
     "en": "Haiyang Oriental Spaceport"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-01",
+   "extra": {
+    "status": "To Be Determined"
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+   "title": {
+    "pl": "HASTE | Leidos-3",
+    "en": "HASTE | Leidos-3"
+   },
+   "starts_at": "2026-12-31T00:00:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety Electron – Rocket Lab. Miejsce: Wallops Flight Facility, Virginia, USA. Status terminu: termin wstępny. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Electron, operated by Rocket Lab. Site: Wallops Flight Facility, Virginia, USA. Schedule status: date to be determined. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Rocket Lab",
+     "en": "Rocket Lab"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Wallops Flight Facility, Virginia, USA",
+    "en": "Wallops Flight Facility, Virginia, USA"
    },
    "source": {
     "pl": "The Space Devs (Launch Library 2)",
