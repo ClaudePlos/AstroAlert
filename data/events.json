@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:28:36Z",
+ "generated_at": "2026-12-03T13:50:46Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -63,14 +63,14 @@
  },
  "stats": {
   "total": 145,
-  "upcoming": 143,
+  "upcoming": 142,
   "poland": 35,
   "new_today": 3,
   "by_category": {
    "sky": 111,
    "launch": 25,
    "spaceweather": 1,
-   "asteroid": 6,
+   "asteroid": 5,
    "mission": 0
   }
  },
