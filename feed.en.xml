@@ -4,7 +4,15 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Fri, 04 Dec 2026 19:53:52 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:54:00 +0000</lastBuildDate>
+  <item>
+    <title>Close approach of asteroid 2010 VQ</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#neo-3550139-2026-12-12</link>
+    <guid isPermaLink="false">neo-3550139-2026-12-12</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Asteroids</category>
+    <description>&lt;p&gt;&lt;strong&gt;12.12.2026, 04:55 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;An asteroid with an estimated diameter of 8–17 m will pass Earth at 1.75 million km, or 4.6 times the Earth–Moon distance, travelling at 4.3 km/s. For scale: an object this size would burn up in the atmosphere as a bright fireball. This is one of the closer approaches of the week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3550139&quot;&gt;Object record in the JPL database&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://cneos.jpl.nasa.gov/ca/&quot;&gt;Upcoming close approaches – CNEOS&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Starship | Starlink Group 31-3 (Starship Flight 16)</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27</link>
@@ -176,14 +184,6 @@ The constellation will be interconnected with Optical Inter-Satellite Links (OIS
 The constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for simpler hand-offs, greater bandwidth and fault tolerance. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
-    <title>Close approach of asteroid 2019 XF2</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#neo-3906633-2026-12-04</link>
-    <guid isPermaLink="false">neo-3906633-2026-12-04</guid>
-    <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Asteroids</category>
-    <description>&lt;p&gt;&lt;strong&gt;04.12.2026, 00:35 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;An asteroid with an estimated diameter of 10–23 m will pass Earth at 1.19 million km, or 3.1 times the Earth–Moon distance, travelling at 10.2 km/s. For scale: an object this size would burn up in the atmosphere as a bright fireball. This is one of the closer approaches of the week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3906633&quot;&gt;Object record in the JPL database&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://cneos.jpl.nasa.gov/ca/&quot;&gt;Upcoming close approaches – CNEOS&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
     <title>Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-dca8749f-1552-485a-8061-f1ad79055b8d</link>
     <guid isPermaLink="false">ll2-dca8749f-1552-485a-8061-f1ad79055b8d</guid>
@@ -337,6 +337,6 @@ The constellation will eventually consists of 13000 satellites. Launch dates sli
     <guid isPermaLink="false">ll2-b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c</guid>
     <pubDate>Thu, 29 Oct 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;06.12.2026, 15:54 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: confirmed. Mission: A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+    <description>&lt;p&gt;&lt;strong&gt;07.12.2026, 15:50 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: confirmed. Mission: A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel></rss>

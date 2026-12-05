@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:53:52Z",
+ "generated_at": "2026-12-05T00:54:00Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -19,7 +19,7 @@
     "en": "Astronomical calculations"
    },
    "status": "ok",
-   "count": 112
+   "count": 111
   },
   {
    "id": "launchlibrary",
@@ -62,15 +62,15 @@
   "link": "https://apod.nasa.gov/apod/ap261201.html"
  },
  "stats": {
-  "total": 143,
-  "upcoming": 141,
+  "total": 142,
+  "upcoming": 142,
   "poland": 35,
-  "new_today": 3,
+  "new_today": 1,
   "by_category": {
    "sky": 111,
    "launch": 25,
    "spaceweather": 0,
-   "asteroid": 5,
+   "asteroid": 6,
    "mission": 0
   }
  },
@@ -97,131 +97,6 @@
   }
  },
  "events": [
-  {
-   "id": "ostatnia-kwadra-2026-12-01-76e16313",
-   "title": {
-    "pl": "Ostatnia kwadra",
-    "en": "Last Quarter"
-   },
-   "starts_at": "2026-12-01T06:06:00Z",
-   "category": "sky",
-   "subcategory": "moon",
-   "importance": 1,
-   "summary": {
-    "pl": "Księżyc wchodzi w fazę ostatniej kwadry w gwiazdozbiorze Lwa. Odległość od Ziemi: 376 806 km.",
-    "en": "The Moon reaches last quarter in Leo. Distance from Earth: 376,806 km."
-   },
-   "tags": [
-    {
-     "pl": "Księżyc",
-     "en": "Moon"
-    },
-    {
-     "pl": "Ostatnia kwadra",
-     "en": "Last Quarter"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Fazy Księżyca – kalendarz",
-      "en": "Moon phase calendar"
-     },
-     "url": "https://www.timeanddate.com/moon/phases/"
-    },
-    {
-     "label": {
-      "pl": "Mapa nieba na dziś (Stellarium Web)",
-      "en": "Tonight's sky map (Stellarium Web)"
-     },
-     "url": "https://stellarium-web.org/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarium – In-The-Sky.org",
-      "en": "Calendar – In-The-Sky.org"
-     },
-     "url": "https://in-the-sky.org/newscal.php"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "obliczenia własne (efemerydy)",
-    "en": "own ephemeris calculations"
-   },
-   "source_id": "sky",
-   "added_on": "2026-08-31",
-   "extra": {},
-   "poland": {
-    "visible": true,
-    "note": {
-     "pl": "Księżyc wznosi się 40° nad polskim horyzontem.",
-     "en": "The Moon climbs 40° above the Polish horizon."
-    },
-    "max_altitude": 40.3,
-    "best_time": "2026-12-02T05:10:00Z"
-   }
-  },
-  {
-   "id": "neo-3906633-2026-12-04",
-   "title": {
-    "pl": "Bliski przelot planetoidy 2019 XF2",
-    "en": "Close approach of asteroid 2019 XF2"
-   },
-   "starts_at": "2026-12-04T00:35:00Z",
-   "category": "asteroid",
-   "subcategory": "close-approach",
-   "importance": 3,
-   "summary": {
-    "pl": "Planetoida o średnicy szacowanej na 10–23 m minie Ziemię w odległości 1,19 mln km, czyli 3,1 odległości Ziemia–Księżyc, z prędkością 10,2 km/s. Dla skali: obiekt tej wielkości spłonąłby w atmosferze jako jasny bolid. To jedno z bliższych zbliżeń w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
-    "en": "An asteroid with an estimated diameter of 10–23 m will pass Earth at 1.19 million km, or 3.1 times the Earth–Moon distance, travelling at 10.2 km/s. For scale: an object this size would burn up in the atmosphere as a bright fireball. This is one of the closer approaches of the week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
-   },
-   "tags": [
-    {
-     "pl": "planetoida",
-     "en": "asteroid"
-    },
-    {
-     "pl": "NEO",
-     "en": "NEO"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Karta obiektu w bazie JPL",
-      "en": "Object record in the JPL database"
-     },
-     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3906633"
-    },
-    {
-     "label": {
-      "pl": "Najbliższe przeloty – CNEOS",
-      "en": "Upcoming close approaches – CNEOS"
-     },
-     "url": "https://cneos.jpl.nasa.gov/ca/"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NASA NeoWs / CNEOS",
-    "en": "NASA NeoWs / CNEOS"
-   },
-   "source_id": "neows",
-   "added_on": "2026-11-27",
-   "extra": {
-    "miss_distance_km": 1189881,
-    "lunar_distances": 3.1,
-    "diameter_m": [
-     10,
-     23
-    ],
-    "hazardous": false
-   },
-   "poland": {
-    "visible": false
-   }
-  },
   {
    "id": "ll2-5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "title": {
@@ -275,8 +150,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-04T20:02:00Z",
-   "updated_on": "2026-12-04",
    "poland": {
     "visible": false
    }
@@ -287,7 +160,7 @@
     "pl": "Falcon 9 Block 5 | OneWeb 21",
     "en": "Falcon 9 Block 5 | OneWeb 21"
    },
-   "starts_at": "2026-12-06T15:54:00Z",
+   "starts_at": "2026-12-07T15:50:00Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
@@ -334,6 +207,8 @@
    "extra": {
     "status": "Go for Launch"
    },
+   "rescheduled_from": "2026-12-06T15:54:00Z",
+   "updated_on": "2026-12-05",
    "poland": {
     "visible": false
    }
@@ -873,6 +748,66 @@
     "diameter_m": [
      318,
      711
+    ],
+    "hazardous": false
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "neo-3550139-2026-12-12",
+   "title": {
+    "pl": "Bliski przelot planetoidy 2010 VQ",
+    "en": "Close approach of asteroid 2010 VQ"
+   },
+   "starts_at": "2026-12-12T04:55:00Z",
+   "category": "asteroid",
+   "subcategory": "close-approach",
+   "importance": 3,
+   "summary": {
+    "pl": "Planetoida o średnicy szacowanej na 8–17 m minie Ziemię w odległości 1,75 mln km, czyli 4,6 odległości Ziemia–Księżyc, z prędkością 4,3 km/s. Dla skali: obiekt tej wielkości spłonąłby w atmosferze jako jasny bolid. To jedno z bliższych zbliżeń w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
+    "en": "An asteroid with an estimated diameter of 8–17 m will pass Earth at 1.75 million km, or 4.6 times the Earth–Moon distance, travelling at 4.3 km/s. For scale: an object this size would burn up in the atmosphere as a bright fireball. This is one of the closer approaches of the week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
+   },
+   "tags": [
+    {
+     "pl": "planetoida",
+     "en": "asteroid"
+    },
+    {
+     "pl": "NEO",
+     "en": "NEO"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Karta obiektu w bazie JPL",
+      "en": "Object record in the JPL database"
+     },
+     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3550139"
+    },
+    {
+     "label": {
+      "pl": "Najbliższe przeloty – CNEOS",
+      "en": "Upcoming close approaches – CNEOS"
+     },
+     "url": "https://cneos.jpl.nasa.gov/ca/"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "NASA NeoWs / CNEOS",
+    "en": "NASA NeoWs / CNEOS"
+   },
+   "source_id": "neows",
+   "added_on": "2026-12-05",
+   "extra": {
+    "miss_distance_km": 1752568,
+    "lunar_distances": 4.56,
+    "diameter_m": [
+     8,
+     17
     ],
     "hazardous": false
    },
