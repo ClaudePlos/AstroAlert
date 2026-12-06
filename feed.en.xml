@@ -4,7 +4,15 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Sat, 05 Dec 2026 23:59:23 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 14:38:26 +0000</lastBuildDate>
+  <item>
+    <title>Earth at perihelion</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#peryhelium-ziemi-2028-01-04-ca239c71</link>
+    <guid isPermaLink="false">peryhelium-ziemi-2028-01-04-ca239c71</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+    <category>The sky above</category>
+    <description>&lt;p&gt;&lt;strong&gt;04.01.2028, 06:44 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Earth is at its closest to the Sun this year: 147.1 million km. The difference between perihelion and aphelion is about 5 million km – and it is not what causes the seasons; the tilt of Earth's axis is.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://stellarium-web.org/&quot;&gt;Tonight's sky map (Stellarium Web)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://in-the-sky.org/newscal.php&quot;&gt;Calendar – In-The-Sky.org&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>HASTE | Leidos-3</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b</link>
@@ -330,13 +338,5 @@ In early 2022, Globalstar contracted with MDA for the construction of 17 new 2nd
     <description>&lt;p&gt;&lt;strong&gt;10.12.2026, 07:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Long March 12, operated by China Aerospace Science and Technology Corporation. Site: Wenchang Space Launch Site, People's Republic of China. Schedule status: date to be confirmed. Mission: A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.
 
 The constellation will eventually consists of 13000 satellites. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Falcon 9 Block 5 | OneWeb 21</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c</link>
-    <guid isPermaLink="false">ll2-b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c</guid>
-    <pubDate>Thu, 29 Oct 2026 09:00:00 +0000</pubDate>
-    <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;07.12.2026, 15:50 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: confirmed. Mission: A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel></rss>

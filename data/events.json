@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:59:23Z",
+ "generated_at": "2026-12-06T14:38:26Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -19,7 +19,7 @@
     "en": "Astronomical calculations"
    },
    "status": "ok",
-   "count": 111
+   "count": 112
   },
   {
    "id": "launchlibrary",
@@ -62,12 +62,12 @@
   "link": "https://apod.nasa.gov/apod/ap261201.html"
  },
  "stats": {
-  "total": 142,
-  "upcoming": 142,
+  "total": 143,
+  "upcoming": 143,
   "poland": 35,
-  "new_today": 2,
+  "new_today": 1,
   "by_category": {
-   "sky": 111,
+   "sky": 112,
    "launch": 25,
    "spaceweather": 0,
    "asteroid": 6,
@@ -9161,6 +9161,62 @@
     },
     "max_altitude": 72.6,
     "best_time": "2028-01-04T05:20:00Z"
+   }
+  },
+  {
+   "id": "peryhelium-ziemi-2028-01-04-ca239c71",
+   "title": {
+    "pl": "Peryhelium Ziemi",
+    "en": "Earth at perihelion"
+   },
+   "starts_at": "2028-01-04T06:44:00Z",
+   "category": "sky",
+   "subcategory": "season",
+   "importance": 2,
+   "summary": {
+    "pl": "Ziemia jest najbliżej Słońca w tym roku: 147,1 mln km. Różnica między peryhelium a aphelium to około 5 mln km – to nie ona odpowiada za pory roku, tylko nachylenie osi obrotu Ziemi.",
+    "en": "Earth is at its closest to the Sun this year: 147.1 million km. The difference between perihelion and aphelion is about 5 million km – and it is not what causes the seasons; the tilt of Earth's axis is."
+   },
+   "tags": [
+    {
+     "pl": "Ziemia",
+     "en": "Earth"
+    },
+    {
+     "pl": "Słońce",
+     "en": "Sun"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Mapa nieba na dziś (Stellarium Web)",
+      "en": "Tonight's sky map (Stellarium Web)"
+     },
+     "url": "https://stellarium-web.org/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarium – In-The-Sky.org",
+      "en": "Calendar – In-The-Sky.org"
+     },
+     "url": "https://in-the-sky.org/newscal.php"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "obliczenia własne (efemerydy)",
+    "en": "own ephemeris calculations"
+   },
+   "source_id": "sky",
+   "added_on": "2026-12-06",
+   "extra": {},
+   "poland": {
+    "visible": true,
+    "note": {
+     "pl": "Dotyczy wprost polskiego nieba: zmienia długość dnia i sezon obserwacyjny.",
+     "en": "Directly relevant to Polish skies: it changes the day length and the observing season."
+    }
    }
   },
   {
