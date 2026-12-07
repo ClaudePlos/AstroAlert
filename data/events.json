@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:29:45Z",
+ "generated_at": "2026-12-07T00:09:32Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -19,7 +19,7 @@
     "en": "Astronomical calculations"
    },
    "status": "ok",
-   "count": 112
+   "count": 113
   },
   {
    "id": "launchlibrary",
@@ -62,12 +62,12 @@
   "link": "https://apod.nasa.gov/apod/ap261201.html"
  },
  "stats": {
-  "total": 143,
-  "upcoming": 143,
-  "poland": 35,
+  "total": 144,
+  "upcoming": 144,
+  "poland": 36,
   "new_today": 1,
   "by_category": {
-   "sky": 112,
+   "sky": 113,
    "launch": 25,
    "spaceweather": 0,
    "asteroid": 6,
@@ -9282,6 +9282,74 @@
     },
     "max_altitude": 52.8,
     "best_time": "2028-01-05T17:10:00Z"
+   }
+  },
+  {
+   "id": "koniunkcja-merkurego-i-marsa-2028-01-08-4a2fa15f",
+   "title": {
+    "pl": "Koniunkcja Merkurego i Marsa",
+    "en": "Conjunction of Mercury and Mars"
+   },
+   "starts_at": "2028-01-08T23:53:00Z",
+   "category": "sky",
+   "subcategory": "conjunction",
+   "importance": 4,
+   "summary": {
+    "pl": "Dwie planety dzieli na niebie zaledwie 41′ – to mniej niż szerokość palca wyciągniętej ręki. Zjawisko widoczne wieczorem, po zachodzie Słońca, w gwiazdozbiorze Koziorożca. Odległość od Słońca na niebie: 16°.",
+    "en": "Only 41′ separates the two planets – less than the width of a finger at arm's length. Visible in the evening, after sunset, in Capricornus. Angular distance from the Sun: 16°."
+   },
+   "tags": [
+    {
+     "pl": "Merkury",
+     "en": "Mercury"
+    },
+    {
+     "pl": "Mars",
+     "en": "Mars"
+    },
+    {
+     "pl": "koniunkcja",
+     "en": "conjunction"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Mapa nieba na dziś (Stellarium Web)",
+      "en": "Tonight's sky map (Stellarium Web)"
+     },
+     "url": "https://stellarium-web.org/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarium – In-The-Sky.org",
+      "en": "Calendar – In-The-Sky.org"
+     },
+     "url": "https://in-the-sky.org/newscal.php"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "obliczenia własne (efemerydy)",
+    "en": "own ephemeris calculations"
+   },
+   "source_id": "sky",
+   "added_on": "2026-12-07",
+   "extra": {
+    "separation_deg": 0.68,
+    "bodies": [
+     "Mercury",
+     "Mars"
+    ]
+   },
+   "poland": {
+    "visible": true,
+    "note": {
+     "pl": "Parę widać z Polski – maksymalnie 7° nad horyzontem.",
+     "en": "The pair is observable from Poland, up to 7° above the horizon."
+    },
+    "max_altitude": 7.1,
+    "best_time": "2028-01-08T15:00:00Z"
    }
   }
  ]
