@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:13:49Z",
+ "generated_at": "2026-12-11T04:45:13Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -65,7 +65,7 @@
   "total": 146,
   "upcoming": 145,
   "poland": 36,
-  "new_today": 2,
+  "new_today": 3,
   "by_category": {
    "sky": 114,
    "launch": 25,
@@ -161,183 +161,6 @@
    }
   },
   {
-   "id": "neo-3781443-2026-12-10",
-   "title": {
-    "pl": "Przelot planetoidy 2017 RD15",
-    "en": "Asteroid 2017 RD15 passes by"
-   },
-   "starts_at": "2026-12-10T23:02:00Z",
-   "category": "asteroid",
-   "subcategory": "close-approach",
-   "importance": 3,
-   "summary": {
-    "pl": "Planetoida o średnicy szacowanej na 318–711 m minie Ziemię w odległości 21,65 mln km, czyli 56,3 odległości Ziemia–Księżyc, z prędkością 9,0 km/s. Dla skali: obiekt tej skali to już poważny gracz w katalogu planetoid bliskich Ziemi. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
-    "en": "An asteroid with an estimated diameter of 318–711 m will pass Earth at 21.65 million km, or 56.3 times the Earth–Moon distance, travelling at 9.0 km/s. For scale: an object of this scale is a heavyweight in the catalogue of near-Earth asteroids. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
-   },
-   "tags": [
-    {
-     "pl": "planetoida",
-     "en": "asteroid"
-    },
-    {
-     "pl": "NEO",
-     "en": "NEO"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Karta obiektu w bazie JPL",
-      "en": "Object record in the JPL database"
-     },
-     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3781443"
-    },
-    {
-     "label": {
-      "pl": "Najbliższe przeloty – CNEOS",
-      "en": "Upcoming close approaches – CNEOS"
-     },
-     "url": "https://cneos.jpl.nasa.gov/ca/"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NASA NeoWs / CNEOS",
-    "en": "NASA NeoWs / CNEOS"
-   },
-   "source_id": "neows",
-   "added_on": "2026-12-03",
-   "extra": {
-    "miss_distance_km": 21652202,
-    "lunar_distances": 56.33,
-    "diameter_m": [
-     318,
-     711
-    ],
-    "hazardous": false
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
-   "id": "neo-2871399-2026-12-10",
-   "title": {
-    "pl": "Przelot planetoidy 871399 (2017 RD15)",
-    "en": "Asteroid 871399 (2017 RD15) passes by"
-   },
-   "starts_at": "2026-12-10T23:02:00Z",
-   "category": "asteroid",
-   "subcategory": "close-approach",
-   "importance": 3,
-   "summary": {
-    "pl": "Planetoida o średnicy szacowanej na 318–711 m minie Ziemię w odległości 21,65 mln km, czyli 56,3 odległości Ziemia–Księżyc, z prędkością 9,0 km/s. Dla skali: obiekt tej skali to już poważny gracz w katalogu planetoid bliskich Ziemi. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
-    "en": "An asteroid with an estimated diameter of 318–711 m will pass Earth at 21.65 million km, or 56.3 times the Earth–Moon distance, travelling at 9.0 km/s. For scale: an object of this scale is a heavyweight in the catalogue of near-Earth asteroids. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
-   },
-   "tags": [
-    {
-     "pl": "planetoida",
-     "en": "asteroid"
-    },
-    {
-     "pl": "NEO",
-     "en": "NEO"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Karta obiektu w bazie JPL",
-      "en": "Object record in the JPL database"
-     },
-     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2871399"
-    },
-    {
-     "label": {
-      "pl": "Najbliższe przeloty – CNEOS",
-      "en": "Upcoming close approaches – CNEOS"
-     },
-     "url": "https://cneos.jpl.nasa.gov/ca/"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NASA NeoWs / CNEOS",
-    "en": "NASA NeoWs / CNEOS"
-   },
-   "source_id": "neows",
-   "added_on": "2026-12-04",
-   "extra": {
-    "miss_distance_km": 21652180,
-    "lunar_distances": 56.33,
-    "diameter_m": [
-     318,
-     711
-    ],
-    "hazardous": false
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
-   "id": "ll2-4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-   "title": {
-    "pl": "Long March 4B | Unknown Payload",
-    "en": "Long March 4B | Unknown Payload"
-   },
-   "starts_at": "2026-12-11T03:10:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
-   "summary": {
-    "pl": "Start rakiety Long March 4B – China Aerospace Science and Technology Corporation. Miejsce: Taiyuan Satellite Launch Center, People's Republic of China. Status terminu: potwierdzony. Misja: Details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Long March 4B, operated by China Aerospace Science and Technology Corporation. Site: Taiyuan Satellite Launch Center, People's Republic of China. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "China Aerospace Science and Technology Corporation",
-     "en": "China Aerospace Science and Technology Corporation"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "en": "Taiyuan Satellite Launch Center, People's Republic of China"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-12-07",
-   "extra": {
-    "status": "Go for Launch"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "ll2-a2987e9d-6996-4d39-a386-4de61b3f122d",
    "title": {
     "pl": "Angara 1.2 | Kosmos (Unknown Payload)",
@@ -387,63 +210,6 @@
    },
    "source_id": "launchlibrary",
    "added_on": "2026-12-10",
-   "extra": {
-    "status": "Go for Launch"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
-   "id": "ll2-548df42c-ae26-4cc9-921a-f0042941911a",
-   "title": {
-    "pl": "Electron | BlackSky Gen-3 6",
-    "en": "Electron | BlackSky Gen-3 6"
-   },
-   "starts_at": "2026-12-11T13:15:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
-   "summary": {
-    "pl": "Start rakiety Electron – Rocket Lab. Miejsce: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Status terminu: potwierdzony. Misja: Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Electron, operated by Rocket Lab. Site: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Schedule status: confirmed. Mission: Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "Rocket Lab",
-     "en": "Rocket Lab"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "en": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-11-24",
    "extra": {
     "status": "Go for Launch"
    },
@@ -504,8 +270,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-10T14:00:00Z",
-   "updated_on": "2026-12-10",
    "poland": {
     "visible": false
    }
@@ -571,6 +335,65 @@
    }
   },
   {
+   "id": "ll2-548df42c-ae26-4cc9-921a-f0042941911a",
+   "title": {
+    "pl": "Electron | BlackSky Gen-3 6",
+    "en": "Electron | BlackSky Gen-3 6"
+   },
+   "starts_at": "2026-12-12T12:45:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety Electron – Rocket Lab. Miejsce: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Status terminu: potwierdzony. Misja: Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Electron, operated by Rocket Lab. Site: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Schedule status: confirmed. Mission: Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Rocket Lab",
+     "en": "Rocket Lab"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "en": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-11-24",
+   "extra": {
+    "status": "Go for Launch"
+   },
+   "rescheduled_from": "2026-12-11T13:15:00Z",
+   "updated_on": "2026-12-11",
+   "poland": {
+    "visible": false
+   }
+  },
+  {
    "id": "ll2-204d06d4-dc38-4551-9f8b-129db30504c5",
    "title": {
     "pl": "Falcon 9 Block 5 | USSF-321",
@@ -623,8 +446,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-13T00:20:00Z",
-   "updated_on": "2026-12-10",
    "poland": {
     "visible": false
    }
@@ -944,6 +765,70 @@
    }
   },
   {
+   "id": "neo-2481457-2026-12-15",
+   "title": {
+    "pl": "Przelot planetoidy 481457 (2006 XD2)",
+    "en": "Asteroid 481457 (2006 XD2) passes by"
+   },
+   "starts_at": "2026-12-15T02:57:00Z",
+   "category": "asteroid",
+   "subcategory": "close-approach",
+   "importance": 2,
+   "summary": {
+    "pl": "Planetoida o średnicy szacowanej na 159–356 m minie Ziemię w odległości 25,87 mln km, czyli 67,3 odległości Ziemia–Księżyc, z prędkością 17,5 km/s. Dla skali: wielkości niewielkiego wzgórza. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. NASA klasyfikuje ją jako „potencjalnie niebezpieczną” – to jednak wyłącznie techniczna kategoria dla obiektów większych niż ok. 140 m, które zbliżają się do orbity Ziemi. Żaden znany obiekt nie zagraża nam w przewidywalnej przyszłości.",
+    "en": "An asteroid with an estimated diameter of 159–356 m will pass Earth at 25.87 million km, or 67.3 times the Earth–Moon distance, travelling at 17.5 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. NASA classifies it as “potentially hazardous” – but that is purely a technical category for objects larger than about 140 m whose orbits come close to Earth's. No known object threatens us in the foreseeable future."
+   },
+   "tags": [
+    {
+     "pl": "planetoida",
+     "en": "asteroid"
+    },
+    {
+     "pl": "NEO",
+     "en": "NEO"
+    },
+    {
+     "pl": "potencjalnie niebezpieczna",
+     "en": "potentially hazardous"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Karta obiektu w bazie JPL",
+      "en": "Object record in the JPL database"
+     },
+     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2481457"
+    },
+    {
+     "label": {
+      "pl": "Najbliższe przeloty – CNEOS",
+      "en": "Upcoming close approaches – CNEOS"
+     },
+     "url": "https://cneos.jpl.nasa.gov/ca/"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "NASA NeoWs / CNEOS",
+    "en": "NASA NeoWs / CNEOS"
+   },
+   "source_id": "neows",
+   "added_on": "2026-12-11",
+   "extra": {
+    "miss_distance_km": 25866619,
+    "lunar_distances": 67.29,
+    "diameter_m": [
+     159,
+     356
+    ],
+    "hazardous": true
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
    "id": "ll2-987c220c-0e1f-41ed-95b4-5980efa8e907",
    "title": {
     "pl": "Kinetica 1 | Unknown Payload",
@@ -996,8 +881,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-17T02:00:00Z",
-   "updated_on": "2026-12-10",
    "poland": {
     "visible": false
    }
@@ -1068,7 +951,7 @@
     "pl": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
     "en": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")"
    },
-   "starts_at": "2026-12-16T02:35:00Z",
+   "starts_at": "2026-12-17T02:21:00Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
@@ -1115,6 +998,8 @@
    "extra": {
     "status": "To Be Confirmed"
    },
+   "rescheduled_from": "2026-12-16T02:35:00Z",
+   "updated_on": "2026-12-11",
    "poland": {
     "visible": false
    }
@@ -1246,6 +1131,70 @@
    }
   },
   {
+   "id": "neo-3825520-2026-12-18",
+   "title": {
+    "pl": "Przelot planetoidy 2018 LG16",
+    "en": "Asteroid 2018 LG16 passes by"
+   },
+   "starts_at": "2026-12-18T14:40:00Z",
+   "category": "asteroid",
+   "subcategory": "close-approach",
+   "importance": 3,
+   "summary": {
+    "pl": "Planetoida o średnicy szacowanej na 261–583 m minie Ziemię w odległości 19,93 mln km, czyli 51,9 odległości Ziemia–Księżyc, z prędkością 14,3 km/s. Dla skali: wielkości niewielkiego wzgórza. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. NASA klasyfikuje ją jako „potencjalnie niebezpieczną” – to jednak wyłącznie techniczna kategoria dla obiektów większych niż ok. 140 m, które zbliżają się do orbity Ziemi. Żaden znany obiekt nie zagraża nam w przewidywalnej przyszłości.",
+    "en": "An asteroid with an estimated diameter of 261–583 m will pass Earth at 19.93 million km, or 51.9 times the Earth–Moon distance, travelling at 14.3 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. NASA classifies it as “potentially hazardous” – but that is purely a technical category for objects larger than about 140 m whose orbits come close to Earth's. No known object threatens us in the foreseeable future."
+   },
+   "tags": [
+    {
+     "pl": "planetoida",
+     "en": "asteroid"
+    },
+    {
+     "pl": "NEO",
+     "en": "NEO"
+    },
+    {
+     "pl": "potencjalnie niebezpieczna",
+     "en": "potentially hazardous"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Karta obiektu w bazie JPL",
+      "en": "Object record in the JPL database"
+     },
+     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3825520"
+    },
+    {
+     "label": {
+      "pl": "Najbliższe przeloty – CNEOS",
+      "en": "Upcoming close approaches – CNEOS"
+     },
+     "url": "https://cneos.jpl.nasa.gov/ca/"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "NASA NeoWs / CNEOS",
+    "en": "NASA NeoWs / CNEOS"
+   },
+   "source_id": "neows",
+   "added_on": "2026-12-11",
+   "extra": {
+    "miss_distance_km": 19931999,
+    "lunar_distances": 51.85,
+    "diameter_m": [
+     261,
+     583
+    ],
+    "hazardous": true
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
    "id": "ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0",
    "title": {
     "pl": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -1355,8 +1304,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-18T21:14:00Z",
-   "updated_on": "2026-12-10",
    "poland": {
     "visible": false
    }
@@ -1475,65 +1422,6 @@
    }
   },
   {
-   "id": "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "title": {
-    "pl": "Falcon 9 Block 5 | Starlink Group 15-19",
-    "en": "Falcon 9 Block 5 | Starlink Group 15-19"
-   },
-   "starts_at": "2026-12-22T00:00:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 1,
-   "summary": {
-    "pl": "Start rakiety Falcon 9 Block 5 – SpaceX. Miejsce: Vandenberg SFB, CA, USA. Status terminu: termin wstępny. Misja: A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: date to be determined. Mission: A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "SpaceX",
-     "en": "SpaceX"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Vandenberg SFB, CA, USA",
-    "en": "Vandenberg SFB, CA, USA"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-12-08",
-   "extra": {
-    "status": "To Be Determined"
-   },
-   "rescheduled_from": "2026-12-21T20:30:00Z",
-   "updated_on": "2026-12-10",
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "maksimum-roju-ursydy-2026-12-22-d5993ff7",
    "title": {
     "pl": "Maksimum roju Ursydy",
@@ -1611,6 +1499,65 @@
     },
     "max_altitude": 63.7,
     "best_time": "2026-12-23T05:20:00Z"
+   }
+  },
+  {
+   "id": "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "title": {
+    "pl": "Falcon 9 Block 5 | Starlink Group 15-19",
+    "en": "Falcon 9 Block 5 | Starlink Group 15-19"
+   },
+   "starts_at": "2026-12-22T20:16:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 1,
+   "summary": {
+    "pl": "Start rakiety Falcon 9 Block 5 – SpaceX. Miejsce: Vandenberg SFB, CA, USA. Status terminu: potwierdzony. Misja: A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: confirmed. Mission: A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "SpaceX",
+     "en": "SpaceX"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Vandenberg SFB, CA, USA",
+    "en": "Vandenberg SFB, CA, USA"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-08",
+   "extra": {
+    "status": "Go for Launch"
+   },
+   "rescheduled_from": "2026-12-22T00:00:00Z",
+   "updated_on": "2026-12-11",
+   "poland": {
+    "visible": false
    }
   },
   {
@@ -2439,6 +2386,63 @@
    },
    "source_id": "launchlibrary",
    "added_on": "2026-11-30",
+   "extra": {
+    "status": "To Be Determined"
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "ll2-f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
+   "title": {
+    "pl": "Electron | iQPS Launch 11",
+    "en": "Electron | iQPS Launch 11"
+   },
+   "starts_at": "2026-12-31T00:00:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety Electron – Rocket Lab. Miejsce: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Status terminu: termin wstępny. Misja: Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Electron, operated by Rocket Lab. Site: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Schedule status: date to be determined. Mission: Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Rocket Lab",
+     "en": "Rocket Lab"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/f9a8c9f6-5dc4-4e83-9876-2a51140ec806/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "en": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-11",
    "extra": {
     "status": "To Be Determined"
    },
