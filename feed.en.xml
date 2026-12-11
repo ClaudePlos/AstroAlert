@@ -4,7 +4,7 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Fri, 11 Dec 2026 04:45:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 09:10:09 +0000</lastBuildDate>
   <item>
     <title>Electron | iQPS Launch 11</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-f9a8c9f6-5dc4-4e83-9876-2a51140ec806</link>
@@ -12,6 +12,16 @@
     <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
     <description>&lt;p&gt;&lt;strong&gt;31.12.2026, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Electron, operated by Rocket Lab. Site: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Schedule status: date to be determined. Mission: Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/f9a8c9f6-5dc4-4e83-9876-2a51140ec806/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Electron | LOXSAT 1</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069</link>
+    <guid isPermaLink="false">ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Rocket launches</category>
+    <description>&lt;p&gt;&lt;strong&gt;31.12.2026, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Electron, operated by Rocket Lab. Site: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Schedule status: date to be determined. Mission: LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.
+
+The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>Asteroid 2018 LG16 passes by</title>
@@ -36,14 +46,6 @@
     <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
     <category>Asteroids</category>
     <description>&lt;p&gt;&lt;strong&gt;14.12.2026, 14:53 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;An asteroid with an estimated diameter of 400–895 m will pass Earth at 61.34 million km, or 159.6 times the Earth–Moon distance, travelling at 30.0 km/s. For scale: an object of this scale is a heavyweight in the catalogue of near-Earth asteroids. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3395989&quot;&gt;Object record in the JPL database&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://cneos.jpl.nasa.gov/ca/&quot;&gt;Upcoming close approaches – CNEOS&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Angara 1.2 | Kosmos (Unknown Payload)</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-a2987e9d-6996-4d39-a386-4de61b3f122d</link>
-    <guid isPermaLink="false">ll2-a2987e9d-6996-4d39-a386-4de61b3f122d</guid>
-    <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;11.12.2026, 06:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Angara 1.2, operated by Russian Space Forces. Site: Plesetsk Cosmodrome, Russian Federation. Schedule status: confirmed. Mission: Classified satellite(s) for the Russian military. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>Annular solar eclipse</title>
