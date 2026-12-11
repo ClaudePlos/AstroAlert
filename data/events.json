@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:10:09Z",
+ "generated_at": "2026-12-11T22:17:47Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -65,7 +65,7 @@
   "total": 146,
   "upcoming": 145,
   "poland": 36,
-  "new_today": 4,
+  "new_today": 6,
   "by_category": {
    "sky": 114,
    "launch": 25,
@@ -161,63 +161,6 @@
    }
   },
   {
-   "id": "ll2-8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-   "title": {
-    "pl": "Falcon 9 Block 5 | NROL-53",
-    "en": "Falcon 9 Block 5 | NROL-53"
-   },
-   "starts_at": "2026-12-11T14:00:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
-   "summary": {
-    "pl": "Start rakiety Falcon 9 Block 5 – SpaceX. Miejsce: Vandenberg SFB, CA, USA. Status terminu: potwierdzony. Misja: Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: confirmed. Mission: Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "SpaceX",
-     "en": "SpaceX"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Vandenberg SFB, CA, USA",
-    "en": "Vandenberg SFB, CA, USA"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-12-03",
-   "extra": {
-    "status": "Go for Launch"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "neo-3550139-2026-12-12",
    "title": {
     "pl": "Bliski przelot planetoidy 2010 VQ",
@@ -283,7 +226,7 @@
     "pl": "Electron | BlackSky Gen-3 6",
     "en": "Electron | BlackSky Gen-3 6"
    },
-   "starts_at": "2026-12-12T12:45:00Z",
+   "starts_at": "2026-12-13T12:15:00Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
@@ -330,6 +273,8 @@
    "extra": {
     "status": "Go for Launch"
    },
+   "rescheduled_from": "2026-12-12T12:45:00Z",
+   "updated_on": "2026-12-11",
    "poland": {
     "visible": false
    }
@@ -757,7 +702,7 @@
    "source_id": "neows",
    "added_on": "2026-12-11",
    "extra": {
-    "miss_distance_km": 25866619,
+    "miss_distance_km": 25866618,
     "lunar_distances": 67.29,
     "diameter_m": [
      159,
@@ -1814,63 +1759,6 @@
    }
   },
   {
-   "id": "ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-   "title": {
-    "pl": "Falcon 9 Block 5 | NROL-195",
-    "en": "Falcon 9 Block 5 | NROL-195"
-   },
-   "starts_at": "2026-12-31T00:00:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
-   "summary": {
-    "pl": "Start rakiety Falcon 9 Block 5 – SpaceX. Miejsce: Vandenberg SFB, CA, USA. Status terminu: termin wstępny. Misja: Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: date to be determined. Mission: Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "SpaceX",
-     "en": "SpaceX"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Vandenberg SFB, CA, USA",
-    "en": "Vandenberg SFB, CA, USA"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-10-20",
-   "extra": {
-    "status": "To Be Determined"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "title": {
     "pl": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -2430,6 +2318,120 @@
    "location": {
     "pl": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
     "en": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-11",
+   "extra": {
+    "status": "To Be Determined"
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "ll2-4c78e865-8f03-4f47-a081-b507da270d19",
+   "title": {
+    "pl": "Falcon 9 Block 5 | USSF-31",
+    "en": "Falcon 9 Block 5 | USSF-31"
+   },
+   "starts_at": "2026-12-31T00:00:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety Falcon 9 Block 5 – SpaceX. Miejsce: Cape Canaveral SFS, FL, USA. Status terminu: termin wstępny. Misja: Classified US Space Force carrying two payloads directly to geostationary orbit. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Falcon 9 Block 5, operated by SpaceX. Site: Cape Canaveral SFS, FL, USA. Schedule status: date to be determined. Mission: Classified US Space Force carrying two payloads directly to geostationary orbit. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "SpaceX",
+     "en": "SpaceX"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/4c78e865-8f03-4f47-a081-b507da270d19/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Cape Canaveral SFS, FL, USA",
+    "en": "Cape Canaveral SFS, FL, USA"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-11",
+   "extra": {
+    "status": "To Be Determined"
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "ll2-4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
+   "title": {
+    "pl": "Gravity-2 | Demo Flight",
+    "en": "Gravity-2 | Demo Flight"
+   },
+   "starts_at": "2026-12-31T00:00:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety Gravity-2 – Orienspace Technology. Miejsce: Haiyang Oriental Spaceport. Status terminu: termin wstępny. Misja: First test launch of OrienSpace’s Gravity-2 rocket. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Gravity-2, operated by Orienspace Technology. Site: Haiyang Oriental Spaceport. Schedule status: date to be determined. Mission: First test launch of OrienSpace’s Gravity-2 rocket. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Orienspace Technology",
+     "en": "Orienspace Technology"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/4ca86de3-2ff8-4fd3-a22c-35b7fc618610/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Haiyang Oriental Spaceport",
+    "en": "Haiyang Oriental Spaceport"
    },
    "source": {
     "pl": "The Space Devs (Launch Library 2)",
