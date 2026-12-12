@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:27:52Z",
+ "generated_at": "2026-12-12T20:58:45Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -65,7 +65,7 @@
   "total": 146,
   "upcoming": 144,
   "poland": 36,
-  "new_today": 1,
+  "new_today": 2,
   "by_category": {
    "sky": 114,
    "launch": 25,
@@ -2156,63 +2156,6 @@
    }
   },
   {
-   "id": "ll2-3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-   "title": {
-    "pl": "Themis Demonstrator | T1H-1",
-    "en": "Themis Demonstrator | T1H-1"
-   },
-   "starts_at": "2026-12-31T00:00:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
-   "summary": {
-    "pl": "Start rakiety Themis Demonstrator – European Space Agency. Miejsce: Esrange Space Center. Status terminu: termin wstępny. Misja: First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Themis Demonstrator, operated by European Space Agency. Site: Esrange Space Center. Schedule status: date to be determined. Mission: First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "European Space Agency",
-     "en": "European Space Agency"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Esrange Space Center",
-    "en": "Esrange Space Center"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-11-30",
-   "extra": {
-    "status": "To Be Determined"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "ll2-f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
    "title": {
     "pl": "Electron | iQPS Launch 11",
@@ -2433,6 +2376,63 @@
    },
    "source_id": "launchlibrary",
    "added_on": "2026-12-11",
+   "extra": {
+    "status": "To Be Determined"
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "ll2-0196fba7-dd6c-4ba0-bf71-e1460930ffde",
+   "title": {
+    "pl": "HASTE | Leidos-4",
+    "en": "HASTE | Leidos-4"
+   },
+   "starts_at": "2026-12-31T00:00:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety Electron – Rocket Lab. Miejsce: Wallops Flight Facility, Virginia, USA. Status terminu: termin wstępny. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Electron, operated by Rocket Lab. Site: Wallops Flight Facility, Virginia, USA. Schedule status: date to be determined. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Rocket Lab",
+     "en": "Rocket Lab"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/0196fba7-dd6c-4ba0-bf71-e1460930ffde/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Wallops Flight Facility, Virginia, USA",
+    "en": "Wallops Flight Facility, Virginia, USA"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-12",
    "extra": {
     "status": "To Be Determined"
    },

@@ -4,7 +4,15 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Sat, 12 Dec 2026 09:27:52 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 20:58:45 +0000</lastBuildDate>
+  <item>
+    <title>HASTE | Leidos-4</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-0196fba7-dd6c-4ba0-bf71-e1460930ffde</link>
+    <guid isPermaLink="false">ll2-0196fba7-dd6c-4ba0-bf71-e1460930ffde</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Rocket launches</category>
+    <description>&lt;p&gt;&lt;strong&gt;31.12.2026, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Electron, operated by Rocket Lab. Site: Wallops Flight Facility, Virginia, USA. Schedule status: date to be determined. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/0196fba7-dd6c-4ba0-bf71-e1460930ffde/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Asteroid 2015 MN116 passes by</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#neo-3723816-2026-12-19</link>
@@ -196,14 +204,6 @@ The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the 
     <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
     <category>The sky above</category>
     <description>&lt;p&gt;&lt;strong&gt;03.01.2028, 02:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The first major shower of the year, with a very narrow maximum lasting only a few hours – catching it is largely a matter of luck. At maximum, up to 110 meteors per hour in theory (the ZHR – under a perfectly dark sky with the radiant overhead; in practice usually several times fewer). The radiant lies in Boötes. A Moon 31% illuminated will brighten the sky a little. No equipment needed – just a reclining chair, warm clothes and a spot away from city lights.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.imo.net/resources/calendar/&quot;&gt;IMO meteor shower calendar&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Quadrantids&quot;&gt;About the shower – Wikipedia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://stellarium-web.org/&quot;&gt;Tonight's sky map (Stellarium Web)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://in-the-sky.org/newscal.php&quot;&gt;Calendar – In-The-Sky.org&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Themis Demonstrator | T1H-1</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-3b94ad50-3505-496e-8a95-b0bc4c0dadc6</link>
-    <guid isPermaLink="false">ll2-3b94ad50-3505-496e-8a95-b0bc4c0dadc6</guid>
-    <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-    <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;31.12.2026, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Themis Demonstrator, operated by European Space Agency. Site: Esrange Space Center. Schedule status: date to be determined. Mission: First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>The Moon meets Venus</title>
