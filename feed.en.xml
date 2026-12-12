@@ -4,7 +4,15 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Fri, 11 Dec 2026 22:17:47 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 04:30:03 +0000</lastBuildDate>
+  <item>
+    <title>Asteroid 2015 MN116 passes by</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#neo-3723816-2026-12-19</link>
+    <guid isPermaLink="false">neo-3723816-2026-12-19</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Asteroids</category>
+    <description>&lt;p&gt;&lt;strong&gt;19.12.2026, 17:12 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;An asteroid with an estimated diameter of 298–667 m will pass Earth at 36.84 million km, or 95.8 times the Earth–Moon distance, travelling at 30.6 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3723816&quot;&gt;Object record in the JPL database&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://cneos.jpl.nasa.gov/ca/&quot;&gt;Upcoming close approaches – CNEOS&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Electron | iQPS Launch 11</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-f9a8c9f6-5dc4-4e83-9876-2a51140ec806</link>
@@ -46,14 +54,6 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
     <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
     <category>Asteroids</category>
     <description>&lt;p&gt;&lt;strong&gt;18.12.2026, 14:40 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;An asteroid with an estimated diameter of 261–583 m will pass Earth at 19.93 million km, or 51.9 times the Earth–Moon distance, travelling at 14.3 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. NASA classifies it as “potentially hazardous” – but that is purely a technical category for objects larger than about 140 m whose orbits come close to Earth's. No known object threatens us in the foreseeable future.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3825520&quot;&gt;Object record in the JPL database&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://cneos.jpl.nasa.gov/ca/&quot;&gt;Upcoming close approaches – CNEOS&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Asteroid 481457 (2006 XD2) passes by</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#neo-2481457-2026-12-15</link>
-    <guid isPermaLink="false">neo-2481457-2026-12-15</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Asteroids</category>
-    <description>&lt;p&gt;&lt;strong&gt;15.12.2026, 02:57 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;An asteroid with an estimated diameter of 159–356 m will pass Earth at 25.87 million km, or 67.3 times the Earth–Moon distance, travelling at 17.5 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. NASA classifies it as “potentially hazardous” – but that is purely a technical category for objects larger than about 140 m whose orbits come close to Earth's. No known object threatens us in the foreseeable future.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2481457&quot;&gt;Object record in the JPL database&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://cneos.jpl.nasa.gov/ca/&quot;&gt;Upcoming close approaches – CNEOS&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>Asteroid 2007 WB5 passes by</title>

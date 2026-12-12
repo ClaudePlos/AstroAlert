@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:17:47Z",
+ "generated_at": "2026-12-12T04:30:03Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -65,7 +65,7 @@
   "total": 146,
   "upcoming": 145,
   "poland": 36,
-  "new_today": 6,
+  "new_today": 1,
   "by_category": {
    "sky": 114,
    "launch": 25,
@@ -273,8 +273,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-12T12:45:00Z",
-   "updated_on": "2026-12-11",
    "poland": {
     "visible": false
    }
@@ -645,70 +643,6 @@
    "added_on": "2026-12-09",
    "extra": {
     "status": "Go for Launch"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
-   "id": "neo-2481457-2026-12-15",
-   "title": {
-    "pl": "Przelot planetoidy 481457 (2006 XD2)",
-    "en": "Asteroid 481457 (2006 XD2) passes by"
-   },
-   "starts_at": "2026-12-15T02:57:00Z",
-   "category": "asteroid",
-   "subcategory": "close-approach",
-   "importance": 2,
-   "summary": {
-    "pl": "Planetoida o średnicy szacowanej na 159–356 m minie Ziemię w odległości 25,87 mln km, czyli 67,3 odległości Ziemia–Księżyc, z prędkością 17,5 km/s. Dla skali: wielkości niewielkiego wzgórza. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. NASA klasyfikuje ją jako „potencjalnie niebezpieczną” – to jednak wyłącznie techniczna kategoria dla obiektów większych niż ok. 140 m, które zbliżają się do orbity Ziemi. Żaden znany obiekt nie zagraża nam w przewidywalnej przyszłości.",
-    "en": "An asteroid with an estimated diameter of 159–356 m will pass Earth at 25.87 million km, or 67.3 times the Earth–Moon distance, travelling at 17.5 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. NASA classifies it as “potentially hazardous” – but that is purely a technical category for objects larger than about 140 m whose orbits come close to Earth's. No known object threatens us in the foreseeable future."
-   },
-   "tags": [
-    {
-     "pl": "planetoida",
-     "en": "asteroid"
-    },
-    {
-     "pl": "NEO",
-     "en": "NEO"
-    },
-    {
-     "pl": "potencjalnie niebezpieczna",
-     "en": "potentially hazardous"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Karta obiektu w bazie JPL",
-      "en": "Object record in the JPL database"
-     },
-     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2481457"
-    },
-    {
-     "label": {
-      "pl": "Najbliższe przeloty – CNEOS",
-      "en": "Upcoming close approaches – CNEOS"
-     },
-     "url": "https://cneos.jpl.nasa.gov/ca/"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NASA NeoWs / CNEOS",
-    "en": "NASA NeoWs / CNEOS"
-   },
-   "source_id": "neows",
-   "added_on": "2026-12-11",
-   "extra": {
-    "miss_distance_km": 25866618,
-    "lunar_distances": 67.29,
-    "diameter_m": [
-     159,
-     356
-    ],
-    "hazardous": true
    },
    "poland": {
     "visible": false
@@ -1187,6 +1121,66 @@
    "added_on": "2026-10-19",
    "extra": {
     "status": "Go for Launch"
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "neo-3723816-2026-12-19",
+   "title": {
+    "pl": "Przelot planetoidy 2015 MN116",
+    "en": "Asteroid 2015 MN116 passes by"
+   },
+   "starts_at": "2026-12-19T17:12:00Z",
+   "category": "asteroid",
+   "subcategory": "close-approach",
+   "importance": 3,
+   "summary": {
+    "pl": "Planetoida o średnicy szacowanej na 298–667 m minie Ziemię w odległości 36,84 mln km, czyli 95,8 odległości Ziemia–Księżyc, z prędkością 30,6 km/s. Dla skali: wielkości niewielkiego wzgórza. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
+    "en": "An asteroid with an estimated diameter of 298–667 m will pass Earth at 36.84 million km, or 95.8 times the Earth–Moon distance, travelling at 30.6 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
+   },
+   "tags": [
+    {
+     "pl": "planetoida",
+     "en": "asteroid"
+    },
+    {
+     "pl": "NEO",
+     "en": "NEO"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Karta obiektu w bazie JPL",
+      "en": "Object record in the JPL database"
+     },
+     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3723816"
+    },
+    {
+     "label": {
+      "pl": "Najbliższe przeloty – CNEOS",
+      "en": "Upcoming close approaches – CNEOS"
+     },
+     "url": "https://cneos.jpl.nasa.gov/ca/"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "NASA NeoWs / CNEOS",
+    "en": "NASA NeoWs / CNEOS"
+   },
+   "source_id": "neows",
+   "added_on": "2026-12-12",
+   "extra": {
+    "miss_distance_km": 36839185,
+    "lunar_distances": 95.84,
+    "diameter_m": [
+     298,
+     667
+    ],
+    "hazardous": false
    },
    "poland": {
     "visible": false
