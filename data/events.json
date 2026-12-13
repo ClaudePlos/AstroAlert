@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:58:45Z",
+ "generated_at": "2026-12-13T03:17:40Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -19,7 +19,7 @@
     "en": "Astronomical calculations"
    },
    "status": "ok",
-   "count": 115
+   "count": 114
   },
   {
    "id": "launchlibrary",
@@ -46,7 +46,7 @@
     "en": "Asteroids (NASA NeoWs)"
    },
    "status": "ok",
-   "count": 6
+   "count": 5
   }
  ],
  "apod": {
@@ -62,10 +62,10 @@
   "link": "https://apod.nasa.gov/apod/ap261201.html"
  },
  "stats": {
-  "total": 146,
+  "total": 144,
   "upcoming": 144,
   "poland": 36,
-  "new_today": 2,
+  "new_today": 0,
   "by_category": {
    "sky": 114,
    "launch": 25,
@@ -97,129 +97,6 @@
   }
  },
  "events": [
-  {
-   "id": "now-2026-12-09-baa12ac5",
-   "title": {
-    "pl": "Nów",
-    "en": "New Moon"
-   },
-   "starts_at": "2026-12-09T00:51:00Z",
-   "category": "sky",
-   "subcategory": "moon",
-   "importance": 2,
-   "summary": {
-    "pl": "Księżyc wchodzi w fazę nowiu w gwiazdozbiorze Skorpiona. Odległość od Ziemi: 404 346 km. Bezksiężycowe noce wokół tej daty to najlepszy moment w miesiącu na obserwacje galaktyk, mgławic i Drogi Mlecznej.",
-    "en": "The Moon reaches its new phase in Scorpius. Distance from Earth: 404,346 km. The moonless nights around this date are the best time of the month to hunt for galaxies, nebulae and the Milky Way."
-   },
-   "tags": [
-    {
-     "pl": "Księżyc",
-     "en": "Moon"
-    },
-    {
-     "pl": "Nów",
-     "en": "New Moon"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Fazy Księżyca – kalendarz",
-      "en": "Moon phase calendar"
-     },
-     "url": "https://www.timeanddate.com/moon/phases/"
-    },
-    {
-     "label": {
-      "pl": "Mapa nieba na dziś (Stellarium Web)",
-      "en": "Tonight's sky map (Stellarium Web)"
-     },
-     "url": "https://stellarium-web.org/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarium – In-The-Sky.org",
-      "en": "Calendar – In-The-Sky.org"
-     },
-     "url": "https://in-the-sky.org/newscal.php"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "obliczenia własne (efemerydy)",
-    "en": "own ephemeris calculations"
-   },
-   "source_id": "sky",
-   "added_on": "2026-08-31",
-   "extra": {},
-   "poland": {
-    "visible": true,
-    "note": {
-     "pl": "Bezksiężycowe noce nad Polską – najlepszy moment na ciemne niebo.",
-     "en": "Moonless nights over Poland – the best chance of a truly dark sky."
-    }
-   }
-  },
-  {
-   "id": "neo-3550139-2026-12-12",
-   "title": {
-    "pl": "Bliski przelot planetoidy 2010 VQ",
-    "en": "Close approach of asteroid 2010 VQ"
-   },
-   "starts_at": "2026-12-12T04:55:00Z",
-   "category": "asteroid",
-   "subcategory": "close-approach",
-   "importance": 3,
-   "summary": {
-    "pl": "Planetoida o średnicy szacowanej na 8–17 m minie Ziemię w odległości 1,75 mln km, czyli 4,6 odległości Ziemia–Księżyc, z prędkością 4,3 km/s. Dla skali: obiekt tej wielkości spłonąłby w atmosferze jako jasny bolid. To jedno z bliższych zbliżeń w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
-    "en": "An asteroid with an estimated diameter of 8–17 m will pass Earth at 1.75 million km, or 4.6 times the Earth–Moon distance, travelling at 4.3 km/s. For scale: an object this size would burn up in the atmosphere as a bright fireball. This is one of the closer approaches of the week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
-   },
-   "tags": [
-    {
-     "pl": "planetoida",
-     "en": "asteroid"
-    },
-    {
-     "pl": "NEO",
-     "en": "NEO"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Karta obiektu w bazie JPL",
-      "en": "Object record in the JPL database"
-     },
-     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3550139"
-    },
-    {
-     "label": {
-      "pl": "Najbliższe przeloty – CNEOS",
-      "en": "Upcoming close approaches – CNEOS"
-     },
-     "url": "https://cneos.jpl.nasa.gov/ca/"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NASA NeoWs / CNEOS",
-    "en": "NASA NeoWs / CNEOS"
-   },
-   "source_id": "neows",
-   "added_on": "2026-12-05",
-   "extra": {
-    "miss_distance_km": 1752568,
-    "lunar_distances": 4.56,
-    "diameter_m": [
-     8,
-     17
-    ],
-    "hazardous": false
-   },
-   "poland": {
-    "visible": false
-   }
-  },
   {
    "id": "ll2-548df42c-ae26-4cc9-921a-f0042941911a",
    "title": {

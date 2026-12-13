@@ -4,7 +4,7 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Sat, 12 Dec 2026 20:58:45 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 03:17:40 +0000</lastBuildDate>
   <item>
     <title>HASTE | Leidos-4</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-0196fba7-dd6c-4ba0-bf71-e1460930ffde</link>
@@ -162,14 +162,6 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
     <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
     <category>The sky above</category>
     <description>&lt;p&gt;&lt;strong&gt;04.01.2028, 06:44 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Earth is at its closest to the Sun this year: 147.1 million km. The difference between perihelion and aphelion is about 5 million km – and it is not what causes the seasons; the tilt of Earth's axis is.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://stellarium-web.org/&quot;&gt;Tonight's sky map (Stellarium Web)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://in-the-sky.org/newscal.php&quot;&gt;Calendar – In-The-Sky.org&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Close approach of asteroid 2010 VQ</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#neo-3550139-2026-12-12</link>
-    <guid isPermaLink="false">neo-3550139-2026-12-12</guid>
-    <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Asteroids</category>
-    <description>&lt;p&gt;&lt;strong&gt;12.12.2026, 04:55 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;An asteroid with an estimated diameter of 8–17 m will pass Earth at 1.75 million km, or 4.6 times the Earth–Moon distance, travelling at 4.3 km/s. For scale: an object this size would burn up in the atmosphere as a bright fireball. This is one of the closer approaches of the week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3550139&quot;&gt;Object record in the JPL database&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://cneos.jpl.nasa.gov/ca/&quot;&gt;Upcoming close approaches – CNEOS&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>Starship | Starlink Group 31-3 (Starship Flight 16)</title>
@@ -340,5 +332,13 @@ This launch will carry 24 satellites to orbit. Launch dates slip often – check
     <pubDate>Tue, 10 Nov 2026 09:00:00 +0000</pubDate>
     <category>The sky above</category>
     <description>&lt;p&gt;&lt;strong&gt;14.12.2027, 02:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The richest shower of the year and the only major one born not from a comet but from asteroid 3200 Phaethon. Its meteors are slow and often colourful. At maximum, up to 150 meteors per hour in theory (the ZHR – under a perfectly dark sky with the radiant overhead; in practice usually several times fewer). The radiant lies in Gemini. Unfortunately the Moon will be 100% illuminated and will drown out the fainter meteors – it is worth observing after it sets. No equipment needed – just a reclining chair, warm clothes and a spot away from city lights.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.imo.net/resources/calendar/&quot;&gt;IMO meteor shower calendar&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Geminids&quot;&gt;About the shower – Wikipedia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://stellarium-web.org/&quot;&gt;Tonight's sky map (Stellarium Web)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://in-the-sky.org/newscal.php&quot;&gt;Calendar – In-The-Sky.org&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Full Moon</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#pelnia-ksiezyca-2027-12-13-30c8da69</link>
+    <guid isPermaLink="false">pelnia-ksiezyca-2027-12-13-30c8da69</guid>
+    <pubDate>Mon, 09 Nov 2026 09:00:00 +0000</pubDate>
+    <category>The sky above</category>
+    <description>&lt;p&gt;&lt;strong&gt;13.12.2027, 16:16 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Moon reaches full phase in Taurus. Distance from Earth: 368,512 km.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.timeanddate.com/moon/phases/&quot;&gt;Moon phase calendar&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://stellarium-web.org/&quot;&gt;Tonight's sky map (Stellarium Web)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://in-the-sky.org/newscal.php&quot;&gt;Calendar – In-The-Sky.org&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel></rss>
