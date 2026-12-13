@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:17:40Z",
+ "generated_at": "2026-12-13T07:30:40Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -103,7 +103,7 @@
     "pl": "Electron | BlackSky Gen-3 6",
     "en": "Electron | BlackSky Gen-3 6"
    },
-   "starts_at": "2026-12-13T12:15:00Z",
+   "starts_at": "2026-12-13T12:45:00Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
@@ -150,6 +150,8 @@
    "extra": {
     "status": "Go for Launch"
    },
+   "rescheduled_from": "2026-12-13T12:15:00Z",
+   "updated_on": "2026-12-13",
    "poland": {
     "visible": false
    }
