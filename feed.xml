@@ -4,7 +4,7 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=pl</link>
   <description>Codziennie aktualizowany przegląd wydarzeń astronomicznych i kosmicznych: zaćmienia, koniunkcje, roje meteorów, starty rakiet, zorze polarne i bliskie przeloty planetoid.</description>
   <language>pl-PL</language>
-  <lastBuildDate>Sun, 13 Dec 2026 07:30:40 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 20:14:37 +0000</lastBuildDate>
   <item>
     <title>HASTE | Leidos-4</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=pl#ll2-0196fba7-dd6c-4ba0-bf71-e1460930ffde</link>
@@ -98,20 +98,20 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
 The constellation will eventually consists of 13000 satellites. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/&quot;&gt;Szczegóły misji&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Kalendarz startów – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
+    <title>HASTE | Blizzard</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=pl#ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b</link>
+    <guid isPermaLink="false">ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Starty rakiet</category>
+    <description>&lt;p&gt;&lt;strong&gt;15.12.2026, 17:30 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Start rakiety Electron – Rocket Lab. Miejsce: Wallops Flight Facility, Virginia, USA. Status terminu: potwierdzony. Misja: Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/&quot;&gt;Szczegóły misji&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Kalendarz startów – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Kinetica 1 | Unknown Payload</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=pl#ll2-987c220c-0e1f-41ed-95b4-5980efa8e907</link>
     <guid isPermaLink="false">ll2-987c220c-0e1f-41ed-95b4-5980efa8e907</guid>
     <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
     <category>Starty rakiet</category>
     <description>&lt;p&gt;&lt;strong&gt;15.12.2026, 03:15 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Start rakiety Kinetica 1 – CAS Space. Miejsce: Haiyang Oriental Spaceport. Status terminu: potwierdzony. Misja: Details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/&quot;&gt;Szczegóły misji&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Kalendarz startów – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>HASTE | Blizzard</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=pl#ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b</link>
-    <guid isPermaLink="false">ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Starty rakiet</category>
-    <description>&lt;p&gt;&lt;strong&gt;14.12.2026, 17:30 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Start rakiety Electron – Rocket Lab. Miejsce: Wallops Flight Facility, Virginia, USA. Status terminu: potwierdzony. Misja: Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/&quot;&gt;Szczegóły misji&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Kalendarz startów – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>Przelot planetoidy 88213 (2001 AF2)</title>
@@ -177,7 +177,7 @@ The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite c
     <guid isPermaLink="false">ll2-204d06d4-dc38-4551-9f8b-129db30504c5</guid>
     <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
     <category>Starty rakiet</category>
-    <description>&lt;p&gt;&lt;strong&gt;14.12.2026, 00:11 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Start rakiety Falcon 9 Block 5 – SpaceX. Miejsce: Vandenberg SFB, CA, USA. Status terminu: potwierdzony. Misja: A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.
+    <description>&lt;p&gt;&lt;strong&gt;14.12.2026, 02:10 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Start rakiety Falcon 9 Block 5 – SpaceX. Miejsce: Vandenberg SFB, CA, USA. Status terminu: potwierdzony. Misja: A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.
 
 The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/&quot;&gt;Szczegóły misji&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Kalendarz startów – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
@@ -281,7 +281,7 @@ This launch will carry 24 satellites to orbit. Terminy startów zmieniają się 
     <guid isPermaLink="false">ll2-548df42c-ae26-4cc9-921a-f0042941911a</guid>
     <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
     <category>Starty rakiet</category>
-    <description>&lt;p&gt;&lt;strong&gt;13.12.2026, 12:45 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Start rakiety Electron – Rocket Lab. Miejsce: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Status terminu: potwierdzony. Misja: Note: Payload and customer identities are uncertain.
+    <description>&lt;p&gt;&lt;strong&gt;14.12.2026, 12:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Start rakiety Electron – Rocket Lab. Miejsce: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Status terminu: potwierdzony. Misja: Note: Payload and customer identities are uncertain.
 
 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/&quot;&gt;Szczegóły misji&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Kalendarz startów – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
