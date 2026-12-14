@@ -4,7 +4,7 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Mon, 14 Dec 2026 02:39:02 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 07:46:31 +0000</lastBuildDate>
   <item>
     <title>HASTE | Leidos-5</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-71489c66-8ecd-4610-9847-3620a543fd75</link>
@@ -12,6 +12,14 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
     <description>&lt;p&gt;&lt;strong&gt;31.12.2026, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Electron, operated by Rocket Lab. Site: Wallops Flight Facility, Virginia, USA. Schedule status: date to be determined. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/71489c66-8ecd-4610-9847-3620a543fd75/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Long March 6A | Unknown Payload</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-71b49ac5-941f-4804-9943-e9346877914a</link>
+    <guid isPermaLink="false">ll2-71b49ac5-941f-4804-9943-e9346877914a</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Rocket launches</category>
+    <description>&lt;p&gt;&lt;strong&gt;18.12.2026, 17:10 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Long March 6A, operated by China Aerospace Science and Technology Corporation. Site: Taiyuan Satellite Launch Center, People's Republic of China. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>HASTE | Leidos-4</title>
@@ -106,20 +114,20 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
 The constellation will eventually consists of 13000 satellites. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
+    <title>Kinetica 1 | Unknown Payload</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-987c220c-0e1f-41ed-95b4-5980efa8e907</link>
+    <guid isPermaLink="false">ll2-987c220c-0e1f-41ed-95b4-5980efa8e907</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Rocket launches</category>
+    <description>&lt;p&gt;&lt;strong&gt;16.12.2026, 03:15 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Kinetica 1, operated by CAS Space. Site: Haiyang Oriental Spaceport. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>HASTE | Blizzard</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b</link>
     <guid isPermaLink="false">ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b</guid>
     <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
     <description>&lt;p&gt;&lt;strong&gt;15.12.2026, 17:30 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Electron, operated by Rocket Lab. Site: Wallops Flight Facility, Virginia, USA. Schedule status: confirmed. Mission: Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Kinetica 1 | Unknown Payload</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-987c220c-0e1f-41ed-95b4-5980efa8e907</link>
-    <guid isPermaLink="false">ll2-987c220c-0e1f-41ed-95b4-5980efa8e907</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;15.12.2026, 03:15 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Kinetica 1, operated by CAS Space. Site: Haiyang Oriental Spaceport. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>Asteroid 88213 (2001 AF2) passes by</title>
@@ -279,7 +287,7 @@ This launch will carry 24 satellites to orbit. Launch dates slip often – check
     <guid isPermaLink="false">ll2-548df42c-ae26-4cc9-921a-f0042941911a</guid>
     <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;14.12.2026, 12:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Electron, operated by Rocket Lab. Site: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Schedule status: confirmed. Mission: Note: Payload and customer identities are uncertain.
+    <description>&lt;p&gt;&lt;strong&gt;14.12.2026, 12:15 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Electron, operated by Rocket Lab. Site: Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand. Schedule status: confirmed. Mission: Note: Payload and customer identities are uncertain.
 
 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
@@ -297,7 +305,7 @@ This launch will carry 24 satellites to orbit. Launch dates slip often – check
     <guid isPermaLink="false">ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f</guid>
     <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;23.12.2026, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Vega-C, operated by Avio S.p.A. Site: Guiana Space Centre, French Guiana. Schedule status: date to be determined. Mission: First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+    <description>&lt;p&gt;&lt;strong&gt;23.12.2026, 09:44 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Vega-C, operated by Avio S.p.A. Site: Guiana Space Centre, French Guiana. Schedule status: date to be confirmed. Mission: First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>December solstice</title>
@@ -330,13 +338,5 @@ This launch will carry 24 satellites to orbit. Launch dates slip often – check
     <pubDate>Tue, 10 Nov 2026 09:00:00 +0000</pubDate>
     <category>The sky above</category>
     <description>&lt;p&gt;&lt;strong&gt;14.12.2027, 02:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The richest shower of the year and the only major one born not from a comet but from asteroid 3200 Phaethon. Its meteors are slow and often colourful. At maximum, up to 150 meteors per hour in theory (the ZHR – under a perfectly dark sky with the radiant overhead; in practice usually several times fewer). The radiant lies in Gemini. Unfortunately the Moon will be 100% illuminated and will drown out the fainter meteors – it is worth observing after it sets. No equipment needed – just a reclining chair, warm clothes and a spot away from city lights.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.imo.net/resources/calendar/&quot;&gt;IMO meteor shower calendar&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Geminids&quot;&gt;About the shower – Wikipedia&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://stellarium-web.org/&quot;&gt;Tonight's sky map (Stellarium Web)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://in-the-sky.org/newscal.php&quot;&gt;Calendar – In-The-Sky.org&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Full Moon</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#pelnia-ksiezyca-2027-12-13-30c8da69</link>
-    <guid isPermaLink="false">pelnia-ksiezyca-2027-12-13-30c8da69</guid>
-    <pubDate>Mon, 09 Nov 2026 09:00:00 +0000</pubDate>
-    <category>The sky above</category>
-    <description>&lt;p&gt;&lt;strong&gt;13.12.2027, 16:16 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Moon reaches full phase in Taurus. Distance from Earth: 368,512 km.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.timeanddate.com/moon/phases/&quot;&gt;Moon phase calendar&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://stellarium-web.org/&quot;&gt;Tonight's sky map (Stellarium Web)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://in-the-sky.org/newscal.php&quot;&gt;Calendar – In-The-Sky.org&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel></rss>
