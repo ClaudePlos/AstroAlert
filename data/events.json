@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:56:14Z",
+ "generated_at": "2026-12-15T13:51:59Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -1270,13 +1270,13 @@
     "pl": "Vega-C | IRIDE 1",
     "en": "Vega-C | IRIDE 1"
    },
-   "starts_at": "2026-12-23T09:44:00Z",
+   "starts_at": "2026-12-23T09:44:25Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
    "summary": {
-    "pl": "Start rakiety Vega-C – Avio S.p.A. Miejsce: Guiana Space Centre, French Guiana. Status terminu: termin do potwierdzenia. Misja: First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Vega-C, operated by Avio S.p.A. Site: Guiana Space Centre, French Guiana. Schedule status: date to be confirmed. Mission: First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard. Launch dates slip often – check the current status before tuning into a webcast."
+    "pl": "Start rakiety Vega-C – Avio S.p.A. Miejsce: Guiana Space Centre, French Guiana. Status terminu: potwierdzony. Misja: First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Vega-C, operated by Avio S.p.A. Site: Guiana Space Centre, French Guiana. Schedule status: confirmed. Mission: First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard. Launch dates slip often – check the current status before tuning into a webcast."
    },
    "tags": [
     {
@@ -1315,7 +1315,7 @@
    "source_id": "launchlibrary",
    "added_on": "2026-11-22",
    "extra": {
-    "status": "To Be Confirmed"
+    "status": "Go for Launch"
    },
    "poland": {
     "visible": false
