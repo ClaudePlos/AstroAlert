@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:15:25Z",
+ "generated_at": "2026-12-16T20:25:15Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -183,7 +183,7 @@
     "pl": "HASTE | Blizzard",
     "en": "HASTE | Blizzard"
    },
-   "starts_at": "2026-12-16T17:30:00Z",
+   "starts_at": "2026-12-16T20:30:00Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
@@ -230,6 +230,8 @@
    "extra": {
     "status": "Go for Launch"
    },
+   "rescheduled_from": "2026-12-16T17:30:00Z",
+   "updated_on": "2026-12-16",
    "poland": {
     "visible": false
    }
@@ -240,7 +242,7 @@
     "pl": "Falcon 9 Block 5 | USSF-491",
     "en": "Falcon 9 Block 5 | USSF-491"
    },
-   "starts_at": "2026-12-17T02:25:37Z",
+   "starts_at": "2026-12-17T04:16:56Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
@@ -287,6 +289,8 @@
    "extra": {
     "status": "Go for Launch"
    },
+   "rescheduled_from": "2026-12-17T02:25:37Z",
+   "updated_on": "2026-12-16",
    "poland": {
     "visible": false
    }
