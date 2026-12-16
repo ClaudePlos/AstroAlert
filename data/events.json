@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:25:15Z",
+ "generated_at": "2026-12-16T23:58:45Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -65,7 +65,7 @@
   "total": 146,
   "upcoming": 145,
   "poland": 36,
-  "new_today": 4,
+  "new_today": 5,
   "by_category": {
    "sky": 115,
    "launch": 25,
@@ -178,65 +178,6 @@
    }
   },
   {
-   "id": "ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "title": {
-    "pl": "HASTE | Blizzard",
-    "en": "HASTE | Blizzard"
-   },
-   "starts_at": "2026-12-16T20:30:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
-   "summary": {
-    "pl": "Start rakiety Electron – Rocket Lab. Miejsce: Wallops Flight Facility, Virginia, USA. Status terminu: potwierdzony. Misja: Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Electron, operated by Rocket Lab. Site: Wallops Flight Facility, Virginia, USA. Schedule status: confirmed. Mission: Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "Rocket Lab",
-     "en": "Rocket Lab"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Wallops Flight Facility, Virginia, USA",
-    "en": "Wallops Flight Facility, Virginia, USA"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-12-09",
-   "extra": {
-    "status": "Go for Launch"
-   },
-   "rescheduled_from": "2026-12-16T17:30:00Z",
-   "updated_on": "2026-12-16",
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "ll2-05ffd064-8ad7-417e-a36c-905f046c602f",
    "title": {
     "pl": "Falcon 9 Block 5 | USSF-491",
@@ -289,8 +230,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-17T02:25:37Z",
-   "updated_on": "2026-12-16",
    "poland": {
     "visible": false
    }
@@ -2311,6 +2250,63 @@
    "location": {
     "pl": "Jiuquan Satellite Launch Center, People's Republic of China",
     "en": "Jiuquan Satellite Launch Center, People's Republic of China"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-16",
+   "extra": {
+    "status": "To Be Determined"
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "ll2-9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
+   "title": {
+    "pl": "Mir | Demo Flight",
+    "en": "Mir | Demo Flight"
+   },
+   "starts_at": "2026-12-31T00:00:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety Mir – Agency for Defense Development. Miejsce: Sea Launch. Status terminu: termin wstępny. Misja: Note: Launch vehicle name is provisional.\r\n\r\nFirst orbital full version launch of the South Korean military small satellite launch vehicle, after 2 sub-orbital tests of individual stages on 30 March and 30 December 2022, and 1 orbital test flight without the 2nd stage on 4 December 2023. Details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Mir, operated by Agency for Defense Development. Site: Sea Launch. Schedule status: date to be determined. Mission: Note: Launch vehicle name is provisional.\r\n\r\nFirst orbital full version launch of the South Korean military small satellite launch vehicle, after 2 sub-orbital tests of individual stages on 30 March and 30 December 2022, and 1 orbital test flight without the 2nd stage on 4 December 2023. Details TBD. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Agency for Defense Development",
+     "en": "Agency for Defense Development"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/9e27a1ed-e81a-4918-b32b-0380cf3a9f8f/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Sea Launch",
+    "en": "Sea Launch"
    },
    "source": {
     "pl": "The Space Devs (Launch Library 2)",
