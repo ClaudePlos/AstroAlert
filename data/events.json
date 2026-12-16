@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:29:13Z",
+ "generated_at": "2026-12-16T16:15:25Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -240,7 +240,7 @@
     "pl": "Falcon 9 Block 5 | USSF-491",
     "en": "Falcon 9 Block 5 | USSF-491"
    },
-   "starts_at": "2026-12-17T02:21:00Z",
+   "starts_at": "2026-12-17T02:25:37Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
@@ -1249,7 +1249,7 @@
    "source_id": "neows",
    "added_on": "2026-12-16",
    "extra": {
-    "miss_distance_km": 29642579,
+    "miss_distance_km": 29642578,
     "lunar_distances": 77.11,
     "diameter_m": [
      208,
