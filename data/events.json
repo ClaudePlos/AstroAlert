@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:53:53Z",
+ "generated_at": "2026-12-19T10:57:08Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -63,14 +63,14 @@
  },
  "stats": {
   "total": 146,
-  "upcoming": 144,
+  "upcoming": 145,
   "poland": 36,
-  "new_today": 13,
+  "new_today": 1,
   "by_category": {
    "sky": 114,
    "launch": 25,
    "spaceweather": 1,
-   "asteroid": 4,
+   "asteroid": 5,
    "mission": 0
   }
  },
@@ -163,76 +163,12 @@
    }
   },
   {
-   "id": "neo-3825520-2026-12-18",
-   "title": {
-    "pl": "Przelot planetoidy 2018 LG16",
-    "en": "Asteroid 2018 LG16 passes by"
-   },
-   "starts_at": "2026-12-18T14:40:00Z",
-   "category": "asteroid",
-   "subcategory": "close-approach",
-   "importance": 3,
-   "summary": {
-    "pl": "Planetoida o średnicy szacowanej na 261–583 m minie Ziemię w odległości 19,93 mln km, czyli 51,9 odległości Ziemia–Księżyc, z prędkością 14,3 km/s. Dla skali: wielkości niewielkiego wzgórza. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. NASA klasyfikuje ją jako „potencjalnie niebezpieczną” – to jednak wyłącznie techniczna kategoria dla obiektów większych niż ok. 140 m, które zbliżają się do orbity Ziemi. Żaden znany obiekt nie zagraża nam w przewidywalnej przyszłości.",
-    "en": "An asteroid with an estimated diameter of 261–583 m will pass Earth at 19.93 million km, or 51.9 times the Earth–Moon distance, travelling at 14.3 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. NASA classifies it as “potentially hazardous” – but that is purely a technical category for objects larger than about 140 m whose orbits come close to Earth's. No known object threatens us in the foreseeable future."
-   },
-   "tags": [
-    {
-     "pl": "planetoida",
-     "en": "asteroid"
-    },
-    {
-     "pl": "NEO",
-     "en": "NEO"
-    },
-    {
-     "pl": "potencjalnie niebezpieczna",
-     "en": "potentially hazardous"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Karta obiektu w bazie JPL",
-      "en": "Object record in the JPL database"
-     },
-     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3825520"
-    },
-    {
-     "label": {
-      "pl": "Najbliższe przeloty – CNEOS",
-      "en": "Upcoming close approaches – CNEOS"
-     },
-     "url": "https://cneos.jpl.nasa.gov/ca/"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NASA NeoWs / CNEOS",
-    "en": "NASA NeoWs / CNEOS"
-   },
-   "source_id": "neows",
-   "added_on": "2026-12-11",
-   "extra": {
-    "miss_distance_km": 19931999,
-    "lunar_distances": 51.85,
-    "diameter_m": [
-     261,
-     583
-    ],
-    "hazardous": true
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0",
    "title": {
     "pl": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
     "en": "Falcon 9 Block 5 | Amazon Leo (LF-04)"
    },
-   "starts_at": "2026-12-19T08:53:00Z",
+   "starts_at": "2026-12-19T11:18:00Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
@@ -279,6 +215,8 @@
    "extra": {
     "status": "Go for Launch"
    },
+   "rescheduled_from": "2026-12-19T08:53:00Z",
+   "updated_on": "2026-12-19",
    "poland": {
     "visible": false
    }
@@ -339,6 +277,69 @@
     ],
     "hazardous": false
    },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "ll2-22e117bf-041c-49d5-9d09-7b180036e143",
+   "title": {
+    "pl": "Ariane 62 | Metop-SG B1",
+    "en": "Ariane 62 | Metop-SG B1"
+   },
+   "starts_at": "2026-12-20T00:36:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 4,
+   "summary": {
+    "pl": "Start rakiety Ariane 62 – Arianespace. Miejsce: Guiana Space Centre, French Guiana. Status terminu: potwierdzony. Misja: Second of EUMETSAT's second generation of Metop weather satellites. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Ariane 62, operated by Arianespace. Site: Guiana Space Centre, French Guiana. Schedule status: confirmed. Mission: Second of EUMETSAT's second generation of Metop weather satellites. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Arianespace",
+     "en": "Arianespace"
+    },
+    {
+     "pl": "nowa rakieta",
+     "en": "new rocket"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Guiana Space Centre, French Guiana",
+    "en": "Guiana Space Centre, French Guiana"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-10-30",
+   "extra": {
+    "status": "Go for Launch"
+   },
+   "rescheduled_from": "2026-12-31T00:00:00Z",
+   "updated_on": "2026-12-19",
    "poland": {
     "visible": false
    }
@@ -902,6 +903,66 @@
    }
   },
   {
+   "id": "neo-3170242-2026-12-23",
+   "title": {
+    "pl": "Przelot planetoidy 2003 YR1",
+    "en": "Asteroid 2003 YR1 passes by"
+   },
+   "starts_at": "2026-12-23T14:37:00Z",
+   "category": "asteroid",
+   "subcategory": "close-approach",
+   "importance": 2,
+   "summary": {
+    "pl": "Planetoida o średnicy szacowanej na 97–216 m minie Ziemię w odległości 14,18 mln km, czyli 36,9 odległości Ziemia–Księżyc, z prędkością 17,7 km/s. Dla skali: wielkości niewielkiego wzgórza. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
+    "en": "An asteroid with an estimated diameter of 97–216 m will pass Earth at 14.18 million km, or 36.9 times the Earth–Moon distance, travelling at 17.7 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
+   },
+   "tags": [
+    {
+     "pl": "planetoida",
+     "en": "asteroid"
+    },
+    {
+     "pl": "NEO",
+     "en": "NEO"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Karta obiektu w bazie JPL",
+      "en": "Object record in the JPL database"
+     },
+     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3170242"
+    },
+    {
+     "label": {
+      "pl": "Najbliższe przeloty – CNEOS",
+      "en": "Upcoming close approaches – CNEOS"
+     },
+     "url": "https://cneos.jpl.nasa.gov/ca/"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "NASA NeoWs / CNEOS",
+    "en": "NASA NeoWs / CNEOS"
+   },
+   "source_id": "neows",
+   "added_on": "2026-12-19",
+   "extra": {
+    "miss_distance_km": 14178409,
+    "lunar_distances": 36.88,
+    "diameter_m": [
+     97,
+     216
+    ],
+    "hazardous": false
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
    "id": "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc",
    "title": {
     "pl": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -954,8 +1015,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-22T20:16:00Z",
-   "updated_on": "2026-12-18",
    "poland": {
     "visible": false
    }
@@ -1220,13 +1279,13 @@
     "pl": "Long March 4B | Unknown Payload",
     "en": "Long March 4B | Unknown Payload"
    },
-   "starts_at": "2026-12-26T10:00:00Z",
+   "starts_at": "2026-12-26T11:40:00Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 2,
    "summary": {
-    "pl": "Start rakiety Long March 4B – China Aerospace Science and Technology Corporation. Miejsce: Jiuquan Satellite Launch Center, People's Republic of China. Status terminu: termin do potwierdzenia. Misja: Details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Long March 4B, operated by China Aerospace Science and Technology Corporation. Site: Jiuquan Satellite Launch Center, People's Republic of China. Schedule status: date to be confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast."
+    "pl": "Start rakiety Long March 4B – China Aerospace Science and Technology Corporation. Miejsce: Jiuquan Satellite Launch Center, People's Republic of China. Status terminu: potwierdzony. Misja: Details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Long March 4B, operated by China Aerospace Science and Technology Corporation. Site: Jiuquan Satellite Launch Center, People's Republic of China. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast."
    },
    "tags": [
     {
@@ -1265,8 +1324,10 @@
    "source_id": "launchlibrary",
    "added_on": "2026-12-17",
    "extra": {
-    "status": "To Be Confirmed"
+    "status": "Go for Launch"
    },
+   "rescheduled_from": "2026-12-26T10:00:00Z",
+   "updated_on": "2026-12-19",
    "poland": {
     "visible": false
    }
@@ -1580,67 +1641,6 @@
    }
   },
   {
-   "id": "ll2-22e117bf-041c-49d5-9d09-7b180036e143",
-   "title": {
-    "pl": "Ariane 62 | Metop-SG B1",
-    "en": "Ariane 62 | Metop-SG B1"
-   },
-   "starts_at": "2026-12-31T00:00:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 4,
-   "summary": {
-    "pl": "Start rakiety Ariane 62 – Arianespace. Miejsce: Guiana Space Centre, French Guiana. Status terminu: termin wstępny. Misja: Second of EUMETSAT's second generation of Metop weather satellites. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Ariane 62, operated by Arianespace. Site: Guiana Space Centre, French Guiana. Schedule status: date to be determined. Mission: Second of EUMETSAT's second generation of Metop weather satellites. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "Arianespace",
-     "en": "Arianespace"
-    },
-    {
-     "pl": "nowa rakieta",
-     "en": "new rocket"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Guiana Space Centre, French Guiana",
-    "en": "Guiana Space Centre, French Guiana"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-10-30",
-   "extra": {
-    "status": "To Be Determined"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "title": {
     "pl": "Electron | LOXSAT 1",
@@ -1693,8 +1693,6 @@
    "extra": {
     "status": "To Be Determined"
    },
-   "rescheduled_from": "2026-12-22T01:45:00Z",
-   "updated_on": "2026-12-18",
    "poland": {
     "visible": false
    }
