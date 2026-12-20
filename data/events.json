@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:02:55Z",
+ "generated_at": "2026-12-20T16:19:45Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -215,8 +215,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-20T20:45:00Z",
-   "updated_on": "2026-12-20",
    "poland": {
     "visible": false
    }
@@ -578,8 +576,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-20T00:36:00Z",
-   "updated_on": "2026-12-20",
    "poland": {
     "visible": false
    }
@@ -637,8 +633,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-31T00:00:00Z",
-   "updated_on": "2026-12-20",
    "poland": {
     "visible": false
    }
