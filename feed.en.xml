@@ -4,7 +4,7 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Mon, 21 Dec 2026 13:26:48 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 20:27:09 +0000</lastBuildDate>
   <item>
     <title>Falcon Heavy | Griffin Mission One</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-d3bd7fb2-fac6-49fc-ae52-cee07d2fde67</link>
@@ -12,6 +12,14 @@
     <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
     <description>&lt;p&gt;&lt;strong&gt;31.01.2027, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Falcon Heavy, operated by SpaceX. Site: Kennedy Space Center, FL, USA. Schedule status: date to be determined. Mission: Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>SSLV | AayulSAT-1A &amp; others</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-e59ff9a4-f72f-4841-8546-3c94346ecdba</link>
+    <guid isPermaLink="false">ll2-e59ff9a4-f72f-4841-8546-3c94346ecdba</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Rocket launches</category>
+    <description>&lt;p&gt;&lt;strong&gt;31.01.2027, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of SSLV, operated by Indian Space Research Organization. Site: Satish Dhawan Space Centre, India. Schedule status: date to be determined. Mission: Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>Asteroid 2019 UT9 passes by</title>
@@ -180,14 +188,6 @@ The constellation will eventually consists of 13000 satellites. Launch dates sli
     <description>&lt;p&gt;&lt;strong&gt;24.12.2026, 07:40 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;An asteroid with an estimated diameter of 662–1,479 m will pass Earth at 15.14 million km, or 39.4 times the Earth–Moon distance, travelling at 12.2 km/s. For scale: an object of this scale is a heavyweight in the catalogue of near-Earth asteroids. This is not a close encounter – it makes the list as one of the largest objects passing us this week. NASA classifies it as “potentially hazardous” – but that is purely a technical category for objects larger than about 140 m whose orbits come close to Earth's. No known object threatens us in the foreseeable future.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2033342&quot;&gt;Object record in the JPL database&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://cneos.jpl.nasa.gov/ca/&quot;&gt;Upcoming close approaches – CNEOS&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
-    <title>Kuaizhou 11 | Unknown Payload</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb</link>
-    <guid isPermaLink="false">ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;21.12.2026, 18:35 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Kuaizhou 11, operated by ExPace. Site: Jiuquan Satellite Launch Center, People's Republic of China. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
     <title>Greatest eastern elongation of Mercury (19°)</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#maksymalna-elongacja-merkurego-wschodnia-19-2028-01-17-af086c32</link>
     <guid isPermaLink="false">maksymalna-elongacja-merkurego-wschodnia-19-2028-01-17-af086c32</guid>
@@ -267,7 +267,7 @@ The system will be integrated on a Rocket Lab Photon-LEO satellite bus and colle
     <guid isPermaLink="false">ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27</guid>
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;21.12.2026, 21:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Starship V3, operated by SpaceX. Site: SpaceX Starbase, TX, USA. Schedule status: confirmed. Mission: 16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.
+    <description>&lt;p&gt;&lt;strong&gt;21.12.2026, 21:10 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Starship V3, operated by SpaceX. Site: SpaceX Starbase, TX, USA. Schedule status: confirmed. Mission: 16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.
 
 The ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.
 
@@ -329,7 +329,7 @@ Starship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly e
     <guid isPermaLink="false">ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f</guid>
     <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;23.12.2026, 09:44 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Vega-C, operated by Avio S.p.A. Site: Guiana Space Centre, French Guiana. Schedule status: confirmed. Mission: First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+    <description>&lt;p&gt;&lt;strong&gt;26.12.2026, 09:44 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Vega-C, operated by Avio S.p.A. Site: Guiana Space Centre, French Guiana. Schedule status: date to be confirmed. Mission: First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>December solstice</title>
