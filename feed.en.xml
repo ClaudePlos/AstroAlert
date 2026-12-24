@@ -4,7 +4,15 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Thu, 24 Dec 2026 12:44:06 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 17:55:57 +0000</lastBuildDate>
+  <item>
+    <title>Epsilon S | Demo Flight</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-cb0c27fd-496c-4f74-aa04-9c0e5af33e3c</link>
+    <guid isPermaLink="false">ll2-cb0c27fd-496c-4f74-aa04-9c0e5af33e3c</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Rocket launches</category>
+    <description>&lt;p&gt;&lt;strong&gt;01.02.2027, 03:30 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Epsilon S, operated by Japan Aerospace Exploration Agency. Site: Uchinoura Space Center, Japan. Schedule status: confirmed. Mission: Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>New Moon</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#now-2028-01-26-218e52b4</link>
@@ -167,7 +175,7 @@ The Time Diversification series include reconnaissance satellites in medium incl
     <guid isPermaLink="false">ll2-0825dab9-0f0f-4855-818e-3e88038d5799</guid>
     <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;28.12.2026, 01:48 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: confirmed. Mission: A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.
+    <description>&lt;p&gt;&lt;strong&gt;30.12.2026, 01:20 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Falcon 9 Block 5, operated by SpaceX. Site: Vandenberg SFB, CA, USA. Schedule status: confirmed. Mission: A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.
 
 The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
@@ -204,14 +212,6 @@ The constellation will eventually consists of 13000 satellites. Launch dates sli
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Rocket launches</category>
     <description>&lt;p&gt;&lt;strong&gt;26.12.2026, 11:40 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Long March 4B, operated by China Aerospace Science and Technology Corporation. Site: Jiuquan Satellite Launch Center, People's Republic of China. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Long March 2C | Unknown Payload</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e</link>
-    <guid isPermaLink="false">ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e</guid>
-    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;24.12.2026, 14:25 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Long March 2C, operated by China Aerospace Science and Technology Corporation. Site: Xichang Satellite Launch Center, People's Republic of China. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>Asteroid 33342 (1998 WT24) passes by</title>
