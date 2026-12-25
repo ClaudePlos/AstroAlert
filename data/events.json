@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:47:38Z",
+ "generated_at": "2026-12-25T12:31:39Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -37,7 +37,7 @@
     "en": "Space weather (NOAA SWPC)"
    },
    "status": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "id": "neows",
@@ -62,15 +62,15 @@
   "link": "https://apod.nasa.gov/apod/ap261201.html"
  },
  "stats": {
-  "total": 146,
-  "upcoming": 141,
-  "poland": 33,
+  "total": 145,
+  "upcoming": 143,
+  "poland": 34,
   "new_today": 2,
   "by_category": {
-   "sky": 112,
+   "sky": 113,
    "launch": 25,
    "spaceweather": 0,
-   "asteroid": 4,
+   "asteroid": 5,
    "mission": 0
   }
  },
@@ -97,62 +97,6 @@
   }
  },
  "events": [
-  {
-   "id": "przesilenie-zimowe-2026-12-21-c6f11fe6",
-   "title": {
-    "pl": "Przesilenie zimowe",
-    "en": "December solstice"
-   },
-   "starts_at": "2026-12-21T20:46:00Z",
-   "category": "sky",
-   "subcategory": "season",
-   "importance": 3,
-   "summary": {
-    "pl": "Najkrótszy dzień roku na półkuli północnej. Od tego momentu dnia zaczyna przybywać – początek astronomicznej zimy.",
-    "en": "The shortest day of the year in the northern hemisphere. From now on the days grow longer – astronomical winter begins."
-   },
-   "tags": [
-    {
-     "pl": "Słońce",
-     "en": "Sun"
-    },
-    {
-     "pl": "pory roku",
-     "en": "seasons"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Mapa nieba na dziś (Stellarium Web)",
-      "en": "Tonight's sky map (Stellarium Web)"
-     },
-     "url": "https://stellarium-web.org/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarium – In-The-Sky.org",
-      "en": "Calendar – In-The-Sky.org"
-     },
-     "url": "https://in-the-sky.org/newscal.php"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "obliczenia własne (efemerydy)",
-    "en": "own ephemeris calculations"
-   },
-   "source_id": "sky",
-   "added_on": "2026-08-31",
-   "extra": {},
-   "poland": {
-    "visible": true,
-    "note": {
-     "pl": "Dotyczy wprost polskiego nieba: zmienia długość dnia i sezon obserwacyjny.",
-     "en": "Directly relevant to Polish skies: it changes the day length and the observing season."
-    }
-   }
-  },
   {
    "id": "maksimum-roju-ursydy-2026-12-22-d5993ff7",
    "title": {
@@ -300,139 +244,6 @@
     },
     "max_altitude": 63.4,
     "best_time": "2026-12-24T23:40:00Z"
-   }
-  },
-  {
-   "id": "neo-2033342-2026-12-24",
-   "title": {
-    "pl": "Przelot planetoidy 33342 (1998 WT24)",
-    "en": "Asteroid 33342 (1998 WT24) passes by"
-   },
-   "starts_at": "2026-12-24T07:40:00Z",
-   "category": "asteroid",
-   "subcategory": "close-approach",
-   "importance": 3,
-   "summary": {
-    "pl": "Planetoida o średnicy szacowanej na 662–1 479 m minie Ziemię w odległości 15,14 mln km, czyli 39,4 odległości Ziemia–Księżyc, z prędkością 12,2 km/s. Dla skali: obiekt tej skali to już poważny gracz w katalogu planetoid bliskich Ziemi. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. NASA klasyfikuje ją jako „potencjalnie niebezpieczną” – to jednak wyłącznie techniczna kategoria dla obiektów większych niż ok. 140 m, które zbliżają się do orbity Ziemi. Żaden znany obiekt nie zagraża nam w przewidywalnej przyszłości.",
-    "en": "An asteroid with an estimated diameter of 662–1,479 m will pass Earth at 15.14 million km, or 39.4 times the Earth–Moon distance, travelling at 12.2 km/s. For scale: an object of this scale is a heavyweight in the catalogue of near-Earth asteroids. This is not a close encounter – it makes the list as one of the largest objects passing us this week. NASA classifies it as “potentially hazardous” – but that is purely a technical category for objects larger than about 140 m whose orbits come close to Earth's. No known object threatens us in the foreseeable future."
-   },
-   "tags": [
-    {
-     "pl": "planetoida",
-     "en": "asteroid"
-    },
-    {
-     "pl": "NEO",
-     "en": "NEO"
-    },
-    {
-     "pl": "potencjalnie niebezpieczna",
-     "en": "potentially hazardous"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Karta obiektu w bazie JPL",
-      "en": "Object record in the JPL database"
-     },
-     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2033342"
-    },
-    {
-     "label": {
-      "pl": "Najbliższe przeloty – CNEOS",
-      "en": "Upcoming close approaches – CNEOS"
-     },
-     "url": "https://cneos.jpl.nasa.gov/ca/"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NASA NeoWs / CNEOS",
-    "en": "NASA NeoWs / CNEOS"
-   },
-   "source_id": "neows",
-   "added_on": "2026-12-17",
-   "extra": {
-    "miss_distance_km": 15143237,
-    "lunar_distances": 39.39,
-    "diameter_m": [
-     662,
-     1479
-    ],
-    "hazardous": true
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
-   "id": "burza-geomagnetyczna-g1-szansa-na-zorze-polarna-2026-12-24-7a13f439",
-   "title": {
-    "pl": "Burza geomagnetyczna G1 – szansa na zorzę polarną",
-    "en": "G1 geomagnetic storm – chance of aurora"
-   },
-   "starts_at": "2026-12-24T18:00:00Z",
-   "category": "spaceweather",
-   "subcategory": "aurora",
-   "importance": 3,
-   "summary": {
-    "pl": "NOAA prognozuje na ten dzień indeks Kp = 6, czyli słaba burza geomagnetyczna (G1). Zorza polarna możliwa nad Skandynawią, Szkocją i Islandią; z Polski raczej nic nie zobaczymy. Prognozy pogody kosmicznej sprawdzają się na 1–3 dni do przodu i potrafią się zmienić z godziny na godzinę.",
-    "en": "NOAA forecasts a Kp index of 6 for this day – a minor geomagnetic storm (G1). Aurora is possible over Scandinavia, Scotland and Iceland; farther south there is little to see. Space weather forecasts are dependable one to three days ahead and can change from hour to hour."
-   },
-   "tags": [
-    {
-     "pl": "zorza polarna",
-     "en": "aurora"
-    },
-    {
-     "pl": "pogoda kosmiczna",
-     "en": "space weather"
-    },
-    {
-     "pl": "G1",
-     "en": "G1"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Prognoza zorzy NOAA (30 min)",
-      "en": "NOAA 30-minute aurora forecast"
-     },
-     "url": "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast"
-    },
-    {
-     "label": {
-      "pl": "Aktualny indeks Kp",
-      "en": "Current Kp index"
-     },
-     "url": "https://www.swpc.noaa.gov/products/planetary-k-index"
-    },
-    {
-     "label": {
-      "pl": "SpaceWeatherLive – zorze na żywo",
-      "en": "SpaceWeatherLive – aurora in real time"
-     },
-     "url": {
-      "pl": "https://www.spaceweatherlive.com/pl.html",
-      "en": "https://www.spaceweatherlive.com/en.html"
-     }
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NOAA Space Weather Prediction Center",
-    "en": "NOAA Space Weather Prediction Center"
-   },
-   "source_id": "swpc",
-   "added_on": "2026-12-24",
-   "extra": {
-    "kp": 5.67
-   },
-   "ephemeral": true,
-   "poland": {
-    "visible": false
    }
   },
   {
@@ -727,8 +538,66 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-26T12:45:00Z",
-   "updated_on": "2026-12-24",
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "neo-2393569-2026-12-27",
+   "title": {
+    "pl": "Przelot planetoidy 393569 (2003 JC13)",
+    "en": "Asteroid 393569 (2003 JC13) passes by"
+   },
+   "starts_at": "2026-12-27T15:53:00Z",
+   "category": "asteroid",
+   "subcategory": "close-approach",
+   "importance": 3,
+   "summary": {
+    "pl": "Planetoida o średnicy szacowanej na 232–518 m minie Ziemię w odległości 25,10 mln km, czyli 65,3 odległości Ziemia–Księżyc, z prędkością 7,4 km/s. Dla skali: wielkości niewielkiego wzgórza. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
+    "en": "An asteroid with an estimated diameter of 232–518 m will pass Earth at 25.10 million km, or 65.3 times the Earth–Moon distance, travelling at 7.4 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
+   },
+   "tags": [
+    {
+     "pl": "planetoida",
+     "en": "asteroid"
+    },
+    {
+     "pl": "NEO",
+     "en": "NEO"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Karta obiektu w bazie JPL",
+      "en": "Object record in the JPL database"
+     },
+     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2393569"
+    },
+    {
+     "label": {
+      "pl": "Najbliższe przeloty – CNEOS",
+      "en": "Upcoming close approaches – CNEOS"
+     },
+     "url": "https://cneos.jpl.nasa.gov/ca/"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "NASA NeoWs / CNEOS",
+    "en": "NASA NeoWs / CNEOS"
+   },
+   "source_id": "neows",
+   "added_on": "2026-12-25",
+   "extra": {
+    "miss_distance_km": 25100799,
+    "lunar_distances": 65.3,
+    "diameter_m": [
+     232,
+     518
+    ],
+    "hazardous": false
+   },
    "poland": {
     "visible": false
    }
@@ -1274,8 +1143,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-30T18:21:00Z",
-   "updated_on": "2026-12-24",
    "poland": {
     "visible": false
    }
@@ -2385,8 +2252,6 @@
    "extra": {
     "status": "To Be Determined"
    },
-   "rescheduled_from": "2027-01-03T08:50:00Z",
-   "updated_on": "2026-12-24",
    "poland": {
     "visible": false
    }
@@ -9495,6 +9360,74 @@
      "pl": "Bezksiężycowe noce nad Polską – najlepszy moment na ciemne niebo.",
      "en": "Moonless nights over Poland – the best chance of a truly dark sky."
     }
+   }
+  },
+  {
+   "id": "koniunkcja-merkurego-i-marsa-2028-01-26-60057c59",
+   "title": {
+    "pl": "Koniunkcja Merkurego i Marsa",
+    "en": "Conjunction of Mercury and Mars"
+   },
+   "starts_at": "2028-01-26T23:12:00Z",
+   "category": "sky",
+   "subcategory": "conjunction",
+   "importance": 3,
+   "summary": {
+    "pl": "Dwie planety dzieli na niebie zaledwie 3,3° – to mniej niż szerokość palca wyciągniętej ręki. Zjawisko widoczne wieczorem, po zachodzie Słońca, w gwiazdozbiorze Koziorożca. Odległość od Słońca na niebie: 13°.",
+    "en": "Only 3.3° separates the two planets – less than the width of a finger at arm's length. Visible in the evening, after sunset, in Capricornus. Angular distance from the Sun: 13°."
+   },
+   "tags": [
+    {
+     "pl": "Merkury",
+     "en": "Mercury"
+    },
+    {
+     "pl": "Mars",
+     "en": "Mars"
+    },
+    {
+     "pl": "koniunkcja",
+     "en": "conjunction"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Mapa nieba na dziś (Stellarium Web)",
+      "en": "Tonight's sky map (Stellarium Web)"
+     },
+     "url": "https://stellarium-web.org/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarium – In-The-Sky.org",
+      "en": "Calendar – In-The-Sky.org"
+     },
+     "url": "https://in-the-sky.org/newscal.php"
+    }
+   ],
+   "location": null,
+   "source": {
+    "pl": "obliczenia własne (efemerydy)",
+    "en": "own ephemeris calculations"
+   },
+   "source_id": "sky",
+   "added_on": "2026-12-25",
+   "extra": {
+    "separation_deg": 3.3,
+    "bodies": [
+     "Mercury",
+     "Mars"
+    ]
+   },
+   "poland": {
+    "visible": true,
+    "note": {
+     "pl": "Parę widać z Polski – maksymalnie 9° nad horyzontem.",
+     "en": "The pair is observable from Poland, up to 9° above the horizon."
+    },
+    "max_altitude": 8.7,
+    "best_time": "2028-01-26T15:30:00Z"
    }
   }
  ]
