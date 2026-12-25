@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:56:00Z",
+ "generated_at": "2026-12-25T22:47:28Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -63,14 +63,14 @@
  },
  "stats": {
   "total": 145,
-  "upcoming": 143,
+  "upcoming": 142,
   "poland": 34,
   "new_today": 2,
   "by_category": {
    "sky": 113,
    "launch": 25,
    "spaceweather": 0,
-   "asteroid": 5,
+   "asteroid": 4,
    "mission": 0
   }
  },
@@ -373,7 +373,7 @@
     "pl": "Falcon 9 Block 5 | Starlink Group 15-21",
     "en": "Falcon 9 Block 5 | Starlink Group 15-21"
    },
-   "starts_at": "2026-12-26T19:18:00Z",
+   "starts_at": "2026-12-26T20:00:00Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 1,
@@ -420,6 +420,8 @@
    "extra": {
     "status": "Go for Launch"
    },
+   "rescheduled_from": "2026-12-26T19:18:00Z",
+   "updated_on": "2026-12-25",
    "poland": {
     "visible": false
    }
@@ -2461,7 +2463,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/"
+     "url": "https://thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
     },
     {
      "label": {
@@ -2579,7 +2581,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
+     "url": "https://thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/?format=json"
     },
     {
      "label": {
@@ -2636,7 +2638,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/"
+     "url": "https://thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json"
     },
     {
      "label": {
