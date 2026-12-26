@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:47:28Z",
+ "generated_at": "2026-12-26T11:53:38Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -19,7 +19,7 @@
     "en": "Astronomical calculations"
    },
    "status": "ok",
-   "count": 115
+   "count": 114
   },
   {
    "id": "launchlibrary",
@@ -62,15 +62,15 @@
   "link": "https://apod.nasa.gov/apod/ap261201.html"
  },
  "stats": {
-  "total": 145,
-  "upcoming": 142,
+  "total": 144,
+  "upcoming": 143,
   "poland": 34,
-  "new_today": 2,
+  "new_today": 4,
   "by_category": {
    "sky": 113,
    "launch": 25,
    "spaceweather": 0,
-   "asteroid": 4,
+   "asteroid": 5,
    "mission": 0
   }
  },
@@ -97,86 +97,6 @@
   }
  },
  "events": [
-  {
-   "id": "maksimum-roju-ursydy-2026-12-22-d5993ff7",
-   "title": {
-    "pl": "Maksimum roju Ursydy",
-    "en": "Ursids meteor shower peak"
-   },
-   "starts_at": "2026-12-22T02:00:00Z",
-   "category": "sky",
-   "subcategory": "meteors",
-   "importance": 3,
-   "summary": {
-    "pl": "Skromny, ale wygodny rój – radiant jest okołobiegunowy, więc widać go przez całą noc. W maksimum teoretycznie do 10 meteorów na godzinę (ZHR – przy idealnie ciemnym niebie i radiancie w zenicie; realnie zwykle kilka razy mniej). Radiant w gwiazdozbiorze Małej Niedźwiedzicy. Niestety Księżyc będzie oświetlony w 94% i zagłuszy słabsze meteory – warto obserwować po jego zachodzie. Nie potrzeba żadnego sprzętu – wystarczy leżak, ciepłe ubranie i miejsce z dala od miejskich świateł.",
-    "en": "A modest but convenient shower – the radiant is circumpolar, so it is up all night. At maximum, up to 10 meteors per hour in theory (the ZHR – under a perfectly dark sky with the radiant overhead; in practice usually several times fewer). The radiant lies in Ursa Minor. Unfortunately the Moon will be 94% illuminated and will drown out the fainter meteors – it is worth observing after it sets. No equipment needed – just a reclining chair, warm clothes and a spot away from city lights."
-   },
-   "tags": [
-    {
-     "pl": "meteory",
-     "en": "meteors"
-    },
-    {
-     "pl": "Ursydy",
-     "en": "Ursids"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Kalendarz rojów IMO",
-      "en": "IMO meteor shower calendar"
-     },
-     "url": "https://www.imo.net/resources/calendar/"
-    },
-    {
-     "label": {
-      "pl": "O roju – Wikipedia",
-      "en": "About the shower – Wikipedia"
-     },
-     "url": {
-      "pl": "https://pl.wikipedia.org/wiki/Ursydy",
-      "en": "https://en.wikipedia.org/wiki/Ursids"
-     }
-    },
-    {
-     "label": {
-      "pl": "Mapa nieba na dziś (Stellarium Web)",
-      "en": "Tonight's sky map (Stellarium Web)"
-     },
-     "url": "https://stellarium-web.org/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarium – In-The-Sky.org",
-      "en": "Calendar – In-The-Sky.org"
-     },
-     "url": "https://in-the-sky.org/newscal.php"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "obliczenia własne (efemerydy)",
-    "en": "own ephemeris calculations"
-   },
-   "source_id": "sky",
-   "added_on": "2026-08-31",
-   "extra": {
-    "zhr": 10,
-    "moon_illumination": 0.94,
-    "radiant_ra": 14.6,
-    "radiant_dec": 76
-   },
-   "poland": {
-    "visible": true,
-    "note": {
-     "pl": "Radiant wznosi się 64° nad horyzont – rój jest z Polski dobrze ustawiony.",
-     "en": "The radiant climbs 64° above the horizon – the shower is well placed for Poland."
-    },
-    "max_altitude": 63.7,
-    "best_time": "2026-12-23T05:20:00Z"
-   }
-  },
   {
    "id": "superpelnia-ksiezyca-2026-12-24-79755ee9",
    "title": {
@@ -247,127 +167,6 @@
    }
   },
   {
-   "id": "neo-3959221-2026-12-25",
-   "title": {
-    "pl": "Przelot planetoidy 2019 YZ3",
-    "en": "Asteroid 2019 YZ3 passes by"
-   },
-   "starts_at": "2026-12-25T19:16:00Z",
-   "category": "asteroid",
-   "subcategory": "close-approach",
-   "importance": 2,
-   "summary": {
-    "pl": "Planetoida o średnicy szacowanej na 149–334 m minie Ziemię w odległości 8,79 mln km, czyli 22,9 odległości Ziemia–Księżyc, z prędkością 22,0 km/s. Dla skali: wielkości niewielkiego wzgórza. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. NASA klasyfikuje ją jako „potencjalnie niebezpieczną” – to jednak wyłącznie techniczna kategoria dla obiektów większych niż ok. 140 m, które zbliżają się do orbity Ziemi. Żaden znany obiekt nie zagraża nam w przewidywalnej przyszłości.",
-    "en": "An asteroid with an estimated diameter of 149–334 m will pass Earth at 8.79 million km, or 22.9 times the Earth–Moon distance, travelling at 22.0 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. NASA classifies it as “potentially hazardous” – but that is purely a technical category for objects larger than about 140 m whose orbits come close to Earth's. No known object threatens us in the foreseeable future."
-   },
-   "tags": [
-    {
-     "pl": "planetoida",
-     "en": "asteroid"
-    },
-    {
-     "pl": "NEO",
-     "en": "NEO"
-    },
-    {
-     "pl": "potencjalnie niebezpieczna",
-     "en": "potentially hazardous"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Karta obiektu w bazie JPL",
-      "en": "Object record in the JPL database"
-     },
-     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3959221"
-    },
-    {
-     "label": {
-      "pl": "Najbliższe przeloty – CNEOS",
-      "en": "Upcoming close approaches – CNEOS"
-     },
-     "url": "https://cneos.jpl.nasa.gov/ca/"
-    }
-   ],
-   "location": null,
-   "source": {
-    "pl": "NASA NeoWs / CNEOS",
-    "en": "NASA NeoWs / CNEOS"
-   },
-   "source_id": "neows",
-   "added_on": "2026-12-18",
-   "extra": {
-    "miss_distance_km": 8786966,
-    "lunar_distances": 22.86,
-    "diameter_m": [
-     149,
-     334
-    ],
-    "hazardous": true
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
-   "id": "ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-   "title": {
-    "pl": "Long March 4B | Unknown Payload",
-    "en": "Long March 4B | Unknown Payload"
-   },
-   "starts_at": "2026-12-26T11:40:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
-   "summary": {
-    "pl": "Start rakiety Long March 4B – China Aerospace Science and Technology Corporation. Miejsce: Jiuquan Satellite Launch Center, People's Republic of China. Status terminu: potwierdzony. Misja: Details TBD. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Long March 4B, operated by China Aerospace Science and Technology Corporation. Site: Jiuquan Satellite Launch Center, People's Republic of China. Schedule status: confirmed. Mission: Details TBD. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "China Aerospace Science and Technology Corporation",
-     "en": "China Aerospace Science and Technology Corporation"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "en": "Jiuquan Satellite Launch Center, People's Republic of China"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-12-17",
-   "extra": {
-    "status": "Go for Launch"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "title": {
     "pl": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -420,8 +219,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2026-12-26T19:18:00Z",
-   "updated_on": "2026-12-25",
    "poland": {
     "visible": false
    }
@@ -1036,57 +833,60 @@
    }
   },
   {
-   "id": "ll2-82949491-5117-4e7c-8d48-10304d2868ca",
+   "id": "neo-2163454-2027-01-01",
    "title": {
-    "pl": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-    "en": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)"
+    "pl": "Przelot planetoidy 163454 (2002 RN129)",
+    "en": "Asteroid 163454 (2002 RN129) passes by"
    },
-   "starts_at": "2026-12-31T00:00:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 2,
+   "starts_at": "2027-01-01T17:11:00Z",
+   "category": "asteroid",
+   "subcategory": "close-approach",
+   "importance": 3,
    "summary": {
-    "pl": "Start rakiety Soyuz 2.1b Fregat – Russian Space Forces. Miejsce: Plesetsk Cosmodrome, Russian Federation. Status terminu: termin wstępny. Misja: Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Soyuz 2.1b Fregat, operated by Russian Space Forces. Site: Plesetsk Cosmodrome, Russian Federation. Schedule status: date to be determined. Mission: Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites. Launch dates slip often – check the current status before tuning into a webcast."
+    "pl": "Planetoida o średnicy szacowanej na 400–895 m minie Ziemię w odległości 51,06 mln km, czyli 132,8 odległości Ziemia–Księżyc, z prędkością 19,0 km/s. Dla skali: obiekt tej skali to już poważny gracz w katalogu planetoid bliskich Ziemi. To nie jest bliskie spotkanie – obiekt trafia do zestawienia jako jeden z największych mijających nas w tym tygodniu. Przelot jest całkowicie bezpieczny – takie zbliżenia zdarzają się regularnie i są rutynowo śledzone.",
+    "en": "An asteroid with an estimated diameter of 400–895 m will pass Earth at 51.06 million km, or 132.8 times the Earth–Moon distance, travelling at 19.0 km/s. For scale: an object of this scale is a heavyweight in the catalogue of near-Earth asteroids. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine."
    },
    "tags": [
     {
-     "pl": "start rakiety",
-     "en": "rocket launch"
+     "pl": "planetoida",
+     "en": "asteroid"
     },
     {
-     "pl": "Russian Space Forces",
-     "en": "Russian Space Forces"
+     "pl": "NEO",
+     "en": "NEO"
     }
    ],
    "links": [
     {
      "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
+      "pl": "Karta obiektu w bazie JPL",
+      "en": "Object record in the JPL database"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
+     "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2163454"
     },
     {
      "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
+      "pl": "Najbliższe przeloty – CNEOS",
+      "en": "Upcoming close approaches – CNEOS"
      },
-     "url": "https://spacelaunchnow.me/"
+     "url": "https://cneos.jpl.nasa.gov/ca/"
     }
    ],
-   "location": {
-    "pl": "Plesetsk Cosmodrome, Russian Federation",
-    "en": "Plesetsk Cosmodrome, Russian Federation"
-   },
+   "location": null,
    "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
+    "pl": "NASA NeoWs / CNEOS",
+    "en": "NASA NeoWs / CNEOS"
    },
-   "source_id": "launchlibrary",
-   "added_on": "2026-12-23",
+   "source_id": "neows",
+   "added_on": "2026-12-26",
    "extra": {
-    "status": "To Be Determined"
+    "miss_distance_km": 51061712,
+    "lunar_distances": 132.83,
+    "diameter_m": [
+     400,
+     895
+    ],
+    "hazardous": false
    },
    "poland": {
     "visible": false
@@ -2056,7 +1856,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
+     "url": "https://thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/?format=json"
     },
     {
      "label": {
@@ -2113,7 +1913,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/"
+     "url": "https://thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/?format=json"
     },
     {
      "label": {
@@ -2174,7 +1974,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/de3d5d91-f115-4a86-b923-203a91a08735/"
+     "url": "https://thespacedevs.com/2.3.0/launches/de3d5d91-f115-4a86-b923-203a91a08735/?format=json"
     },
     {
      "label": {
@@ -2231,7 +2031,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
+     "url": "https://thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json"
     },
     {
      "label": {
@@ -2288,7 +2088,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/"
+     "url": "https://thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/?format=json"
     },
     {
      "label": {
@@ -2373,67 +2173,6 @@
    }
   },
   {
-   "id": "ll2-d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "title": {
-    "pl": "Falcon Heavy | Griffin Mission One",
-    "en": "Falcon Heavy | Griffin Mission One"
-   },
-   "starts_at": "2027-01-31T00:00:00Z",
-   "category": "launch",
-   "subcategory": "rocket",
-   "importance": 4,
-   "summary": {
-    "pl": "Start rakiety Falcon Heavy – SpaceX. Miejsce: Kennedy Space Center, FL, USA. Status terminu: termin wstępny. Misja: Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
-    "en": "Launch of Falcon Heavy, operated by SpaceX. Site: Kennedy Space Center, FL, USA. Schedule status: date to be determined. Mission: Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab. Launch dates slip often – check the current status before tuning into a webcast."
-   },
-   "tags": [
-    {
-     "pl": "start rakiety",
-     "en": "rocket launch"
-    },
-    {
-     "pl": "SpaceX",
-     "en": "SpaceX"
-    },
-    {
-     "pl": "Księżyc",
-     "en": "Moon"
-    }
-   ],
-   "links": [
-    {
-     "label": {
-      "pl": "Szczegóły misji",
-      "en": "Mission details"
-     },
-     "url": "https://thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/"
-    },
-    {
-     "label": {
-      "pl": "Kalendarz startów – Space Launch Now",
-      "en": "Launch schedule – Space Launch Now"
-     },
-     "url": "https://spacelaunchnow.me/"
-    }
-   ],
-   "location": {
-    "pl": "Kennedy Space Center, FL, USA",
-    "en": "Kennedy Space Center, FL, USA"
-   },
-   "source": {
-    "pl": "The Space Devs (Launch Library 2)",
-    "en": "The Space Devs (Launch Library 2)"
-   },
-   "source_id": "launchlibrary",
-   "added_on": "2026-12-21",
-   "extra": {
-    "status": "To Be Determined"
-   },
-   "poland": {
-    "visible": false
-   }
-  },
-  {
    "id": "ll2-e59ff9a4-f72f-4841-8546-3c94346ecdba",
    "title": {
     "pl": "SSLV | AayulSAT-1A & others",
@@ -2463,7 +2202,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/"
     },
     {
      "label": {
@@ -2581,7 +2320,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
     },
     {
      "label": {
@@ -2638,7 +2377,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/"
     },
     {
      "label": {
@@ -2980,6 +2719,63 @@
    }
   },
   {
+   "id": "ll2-d1a3807e-f304-467c-a095-e08b86924347",
+   "title": {
+    "pl": "Firefly Alpha Block 2 | QuickSounder",
+    "en": "Firefly Alpha Block 2 | QuickSounder"
+   },
+   "starts_at": "2027-02-15T00:00:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety Firefly Alpha Block 2 – Firefly Aerospace. Miejsce: Vandenberg SFB, CA, USA. Status terminu: termin wstępny. Misja: QuickSounder is the first satellite mission of the Near Earth Orbit Network (NEON) program of the National Oceanic and Atmospheric Administration (NOAA), which aims to replace the current Joint Polar Satellite System (JPSS) series of polar orbit weather satellites. This pathfinder mission will demonstrate NOAA's ability to launch a small satellite within 3 years, flying a refurbished Advanced Technology Microwave Sounder (ATMS) instrument to polar orbit. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Firefly Alpha Block 2, operated by Firefly Aerospace. Site: Vandenberg SFB, CA, USA. Schedule status: date to be determined. Mission: QuickSounder is the first satellite mission of the Near Earth Orbit Network (NEON) program of the National Oceanic and Atmospheric Administration (NOAA), which aims to replace the current Joint Polar Satellite System (JPSS) series of polar orbit weather satellites. This pathfinder mission will demonstrate NOAA's ability to launch a small satellite within 3 years, flying a refurbished Advanced Technology Microwave Sounder (ATMS) instrument to polar orbit. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Firefly Aerospace",
+     "en": "Firefly Aerospace"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Vandenberg SFB, CA, USA",
+    "en": "Vandenberg SFB, CA, USA"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-26",
+   "extra": {
+    "status": "To Be Determined"
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
    "id": "opozycja-marsa-2027-02-19-e212130e",
    "title": {
     "pl": "Opozycja Marsa",
@@ -3239,6 +3035,124 @@
     },
     "max_altitude": 47.5,
     "best_time": "2027-02-20T23:00:00Z"
+   }
+  },
+  {
+   "id": "ll2-2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+   "title": {
+    "pl": "H3-22 | JSDF SDA satellite",
+    "en": "H3-22 | JSDF SDA satellite"
+   },
+   "starts_at": "2027-02-27T06:50:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 2,
+   "summary": {
+    "pl": "Start rakiety H3-22 – Mitsubishi Heavy Industries. Miejsce: Tanegashima Space Center, Japan. Status terminu: potwierdzony. Misja: Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of H3-22, operated by Mitsubishi Heavy Industries. Site: Tanegashima Space Center, Japan. Schedule status: confirmed. Mission: Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Mitsubishi Heavy Industries",
+     "en": "Mitsubishi Heavy Industries"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Tanegashima Space Center, Japan",
+    "en": "Tanegashima Space Center, Japan"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-26",
+   "extra": {
+    "status": "Go for Launch"
+   },
+   "poland": {
+    "visible": false
+   }
+  },
+  {
+   "id": "ll2-0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+   "title": {
+    "pl": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+    "en": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)"
+   },
+   "starts_at": "2027-02-28T00:00:00Z",
+   "category": "launch",
+   "subcategory": "rocket",
+   "importance": 4,
+   "summary": {
+    "pl": "Start rakiety Ariane 62 – Arianespace. Miejsce: Guiana Space Centre, French Guiana. Status terminu: termin wstępny. Misja: Payload consists of two satellites for Europe's Galileo navigation system. Terminy startów zmieniają się często – przed obserwacją transmisji warto sprawdzić aktualny status.",
+    "en": "Launch of Ariane 62, operated by Arianespace. Site: Guiana Space Centre, French Guiana. Schedule status: date to be determined. Mission: Payload consists of two satellites for Europe's Galileo navigation system. Launch dates slip often – check the current status before tuning into a webcast."
+   },
+   "tags": [
+    {
+     "pl": "start rakiety",
+     "en": "rocket launch"
+    },
+    {
+     "pl": "Arianespace",
+     "en": "Arianespace"
+    },
+    {
+     "pl": "nowa rakieta",
+     "en": "new rocket"
+    }
+   ],
+   "links": [
+    {
+     "label": {
+      "pl": "Szczegóły misji",
+      "en": "Mission details"
+     },
+     "url": "https://thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/"
+    },
+    {
+     "label": {
+      "pl": "Kalendarz startów – Space Launch Now",
+      "en": "Launch schedule – Space Launch Now"
+     },
+     "url": "https://spacelaunchnow.me/"
+    }
+   ],
+   "location": {
+    "pl": "Guiana Space Centre, French Guiana",
+    "en": "Guiana Space Centre, French Guiana"
+   },
+   "source": {
+    "pl": "The Space Devs (Launch Library 2)",
+    "en": "The Space Devs (Launch Library 2)"
+   },
+   "source_id": "launchlibrary",
+   "added_on": "2026-12-26",
+   "extra": {
+    "status": "To Be Determined"
+   },
+   "poland": {
+    "visible": false
    }
   },
   {
