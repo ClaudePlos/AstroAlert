@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:53:38Z",
+ "generated_at": "2026-12-26T16:58:29Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -172,7 +172,7 @@
     "pl": "Falcon 9 Block 5 | Starlink Group 15-21",
     "en": "Falcon 9 Block 5 | Starlink Group 15-21"
    },
-   "starts_at": "2026-12-26T20:00:00Z",
+   "starts_at": "2026-12-26T20:07:45Z",
    "category": "launch",
    "subcategory": "rocket",
    "importance": 1,
@@ -1239,7 +1239,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/"
+     "url": "https://thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
     },
     {
      "label": {
@@ -1361,7 +1361,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/"
+     "url": "https://thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
     },
     {
      "label": {
@@ -1856,7 +1856,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
     },
     {
      "label": {
@@ -1913,7 +1913,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/"
     },
     {
      "label": {
@@ -1974,7 +1974,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/de3d5d91-f115-4a86-b923-203a91a08735/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/de3d5d91-f115-4a86-b923-203a91a08735/"
     },
     {
      "label": {
@@ -2031,7 +2031,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
     },
     {
      "label": {
@@ -2088,7 +2088,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/"
     },
     {
      "label": {
