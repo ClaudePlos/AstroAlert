@@ -4,7 +4,7 @@
   <link>https://ClaudePlos.github.io/AstroAlert/?lang=en</link>
   <description>A daily updated guide to astronomical and space events: eclipses, conjunctions, meteor showers, rocket launches, aurorae and close approaches of asteroids.</description>
   <language>en-GB</language>
-  <lastBuildDate>Mon, 28 Dec 2026 14:44:32 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 21:41:26 +0000</lastBuildDate>
   <item>
     <title>Soyuz 2.1a | Soyuz MS-30</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-0c69c87a-a253-4cdd-b83f-f434ff0f666b</link>
@@ -14,20 +14,20 @@
     <description>&lt;p&gt;&lt;strong&gt;31.03.2027, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Soyuz 2.1a, operated by Russian Federal Space Agency (ROSCOSMOS). Site: Baikonur Cosmodrome, Republic of Kazakhstan. Schedule status: date to be determined. Mission: Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
+    <title>Ariane 62 | Galileo L16 (FOC FM29 &amp; FM30)</title>
+    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-c73425e7-d668-4b80-b123-39cff09b31d7</link>
+    <guid isPermaLink="false">ll2-c73425e7-d668-4b80-b123-39cff09b31d7</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Rocket launches</category>
+    <description>&lt;p&gt;&lt;strong&gt;31.03.2027, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Ariane 62, operated by Arianespace. Site: Guiana Space Centre, French Guiana. Schedule status: date to be determined. Mission: Payload consists of two satellites for Europe's Galileo navigation system. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Asteroid 2007 RA20 passes by</title>
     <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#neo-3384486-2027-01-04</link>
     <guid isPermaLink="false">neo-3384486-2027-01-04</guid>
     <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
     <category>Asteroids</category>
     <description>&lt;p&gt;&lt;strong&gt;04.01.2027, 00:44 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;An asteroid with an estimated diameter of 262–586 m will pass Earth at 28.60 million km, or 74.4 times the Earth–Moon distance, travelling at 13.4 km/s. For scale: roughly the size of a small hill. This is not a close encounter – it makes the list as one of the largest objects passing us this week. The pass is entirely safe – approaches like this happen regularly and are tracked as a matter of routine.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3384486&quot;&gt;Object record in the JPL database&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://cneos.jpl.nasa.gov/ca/&quot;&gt;Upcoming close approaches – CNEOS&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Ariane 62 Block 2 | PLATO</title>
-    <link>https://ClaudePlos.github.io/AstroAlert/?lang=en#ll2-526b4a0f-f0c9-4a20-9066-e9fc8c79307b</link>
-    <guid isPermaLink="false">ll2-526b4a0f-f0c9-4a20-9066-e9fc8c79307b</guid>
-    <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
-    <category>Rocket launches</category>
-    <description>&lt;p&gt;&lt;strong&gt;31.03.2027, 00:00 UTC&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Launch of Ariane 62 Block 2, operated by Arianespace. Site: Guiana Space Centre, French Guiana. Schedule status: date to be determined. Mission: Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives. Launch dates slip often – check the current status before tuning into a webcast.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/&quot;&gt;Mission details&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://spacelaunchnow.me/&quot;&gt;Launch schedule – Space Launch Now&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>Falcon 9 Block 5 | Crew-14</title>
