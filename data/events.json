@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:00:53Z",
+ "generated_at": "2026-12-31T23:29:27Z",
  "site": {
   "title": {
    "pl": "AstroAlert – co ciekawego dzieje się w kosmosie",
@@ -848,8 +848,6 @@
    "extra": {
     "status": "Go for Launch"
    },
-   "rescheduled_from": "2027-01-07T23:49:00Z",
-   "updated_on": "2026-12-31",
    "poland": {
     "visible": false
    }
@@ -1843,7 +1841,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/"
     },
     {
      "label": {
@@ -2018,7 +2016,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/"
     },
     {
      "label": {
@@ -2389,7 +2387,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/"
     },
     {
      "label": {
@@ -2708,7 +2706,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/"
     },
     {
      "label": {
@@ -2769,7 +2767,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/"
     },
     {
      "label": {
@@ -2944,7 +2942,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/"
     },
     {
      "label": {
@@ -3005,7 +3003,7 @@
       "pl": "Szczegóły misji",
       "en": "Mission details"
      },
-     "url": "https://thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/?format=json"
+     "url": "https://thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/"
     },
     {
      "label": {
